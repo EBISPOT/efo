@@ -1,0 +1,19 @@
+# Obsolete classes of the release with their label and term-replaced-by value,
+# one row per (term, label, replacement). Read by ../scripts/term_branches.py,
+# which gives each obsolete term the branches of the live term that replaces
+# it (see term-branches.sparql). The replacement is printed as written: an IRI,
+# an IRI string or a CURIE string; the script normalises all three.
+
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix obo: <http://purl.obolibrary.org/obo/>
+
+SELECT DISTINCT ?term ?label ?replacedBy WHERE
+{
+  ?term a owl:Class ;
+        owl:deprecated true .
+  FILTER (isIRI(?term))
+  OPTIONAL { ?term rdfs:label ?label }
+  OPTIONAL { ?term obo:IAO_0100001 ?replacedBy }
+}
+ORDER BY ?term ?label ?replacedBy
