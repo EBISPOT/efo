@@ -422310,8 +422310,13 @@ Smart-seq3 is a continuation and improvement of the Smart-seq technology, specif
         <obo:IAO_0000115>A method that can jointly capture cytosine DNA methylome (5mC) and transcriptome profiles from single cells/nuclei by partitioning RNA and DNA molecules through the incorporation of 5’-methyl-dCTP instead of dCTP during reverse transcription of RNA.</obo:IAO_0000115>
         <dc:creator>paola</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2021-12-13T15:37:28Z</dc:date>
+        <oboInOwl:hasDbXref>OBI:0003662</oboInOwl:hasDbXref>
         <oboInOwl:hasExactSynonym>methylcytosine and transcriptome sequencing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>single-nucleus methylcytosine and transcriptome sequencing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>snmCT-seq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasNarrowSynonym>scmCT-seq</oboInOwl:hasNarrowSynonym>
         <rdfs:label>mCT-seq</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2840</rdfs:seeAlso>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0030060"/>
@@ -422319,6 +422324,25 @@ Smart-seq3 is a continuation and improvement of the Smart-seq technology, specif
         <owl:annotatedTarget>A method that can jointly capture cytosine DNA methylome (5mC) and transcriptome profiles from single cells/nuclei by partitioning RNA and DNA molecules through the incorporation of 5’-methyl-dCTP instead of dCTP during reverse transcription of RNA.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>http://orcid.org/0000-0002-1196-4871</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>https://www.biorxiv.org/content/10.1101/434845v1</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0030060"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>single-nucleus methylcytosine and transcriptome sequencing</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>DOI:10.1101/434845</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0030060"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>snmCT-seq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>DOI:10.1101/434845</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:42320469</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0030060"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym"/>
+        <owl:annotatedTarget>scmCT-seq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>GEO:GSM4162955</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
@@ -491636,6 +491660,386 @@ Smart-seq3 is a continuation and improvement of the Smart-seq technology, specif
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
         <owl:annotatedTarget>ICELL8 3&apos; DE</owl:annotatedTarget>
         <oboInOwl:hasDbXref>PMID:33472597</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990006 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990006">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0002761"/>
+        <obo:IAO_0000115>A methylation profiling by high throughput sequencing assay that does not use bisulfite. TET2 oxidises 5mC and 5hmC and T4-BGT glucosylates 5hmC, protecting them; APOBEC3A then deaminates unmodified cytosines to uracils, which are read as thymines after sequencing.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-09T12:00:00Z</dc:date>
+        <oboInOwl:hasDbXref>DOI:10.1101/gr.266551.120</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>EMseq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>enzymatic methyl sequencing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>enzymatic methyl-seq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>enzymatic methylation sequencing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasNarrowSynonym>NEBNext Enzymatic Methyl-seq</oboInOwl:hasNarrowSynonym>
+        <rdfs:label>EM-seq</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2842</rdfs:seeAlso>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990006"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A methylation profiling by high throughput sequencing assay that does not use bisulfite. TET2 oxidises 5mC and 5hmC and T4-BGT glucosylates 5hmC, protecting them; APOBEC3A then deaminates unmodified cytosines to uracils, which are read as thymines after sequencing.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:33468551</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:34140313</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990006"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>EMseq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:41102181</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990006"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>enzymatic methyl sequencing</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:34140313</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990006"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>enzymatic methyl-seq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:34140313</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990006"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>enzymatic methylation sequencing</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:41044668</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990006"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym"/>
+        <owl:annotatedTarget>NEBNext Enzymatic Methyl-seq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:41044668</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990007 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990007">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0002761"/>
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0009966"/>
+        <obo:IAO_0000115>A methylation profiling assay in which modified DNA bases (e.g. 5mC, 5hmC, 6mA) are detected directly on native, unconverted and unamplified DNA molecules from the signal of a single-molecule long read sequencer, such as ionic current in nanopore sequencing or polymerase kinetics in SMRT sequencing.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-09T12:00:00Z</dc:date>
+        <oboInOwl:hasBroadSynonym>modified base detection by long read sequencing</oboInOwl:hasBroadSynonym>
+        <oboInOwl:hasExactSynonym>native DNA methylation sequencing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasNarrowSynonym>SMRT methylation detection</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasNarrowSynonym>nanopore methylation sequencing</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasRelatedSynonym>single-molecule methylation sequencing</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>DNA methylation profiling by long read sequencing</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2842</rdfs:seeAlso>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990007"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A methylation profiling assay in which modified DNA bases (e.g. 5mC, 5hmC, 6mA) are detected directly on native, unconverted and unamplified DNA molecules from the signal of a single-molecule long read sequencer, such as ionic current in nanopore sequencing or polymerase kinetics in SMRT sequencing.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:20453866</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:28218897</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:28218898</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990007"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym"/>
+        <owl:annotatedTarget>SMRT methylation detection</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:20453866</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990007"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym"/>
+        <owl:annotatedTarget>nanopore methylation sequencing</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:28218897</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:28218898</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990007"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget>single-molecule methylation sequencing</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:20453866</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990008 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990008">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0008896"/>
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0009966"/>
+        <obo:IAO_0000115>An RNA-Seq assay in which RNA, or cDNA derived from RNA, is sequenced on a long read sequencer (e.g. PacBio SMRT or Oxford Nanopore), so that single reads span full-length or near full-length transcripts.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-09T12:00:00Z</dc:date>
+        <oboInOwl:hasDbXref>ENCODE:NTR:0000445</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>long read RNA-seq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>long-read RNA-seq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>long-read transcriptome sequencing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>lrRNA-seq</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>long read RNA sequencing</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2842</rdfs:seeAlso>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990008"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An RNA-Seq assay in which RNA, or cDNA derived from RNA, is sequenced on a long read sequencer (e.g. PacBio SMRT or Oxford Nanopore), so that single reads span full-length or near full-length transcripts.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:38849569</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:42830932</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990008"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>long read RNA-seq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:38849569</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990008"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>long-read RNA-seq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:38849569</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990008"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>long-read transcriptome sequencing</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:37267159</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990008"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget>lrRNA-seq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:38849569</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990009 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990009">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0008441"/>
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990008"/>
+        <obo:IAO_0000115>A full length single cell RNA sequencing assay in which barcoded full-length cDNA from individual cells is sequenced on a long read sequencer, so that single reads span entire transcript isoforms together with their cell barcode.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-09T12:00:00Z</dc:date>
+        <oboInOwl:hasDbXref>ENCODE:NTR:0000642</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>long read single-cell RNA-seq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>single-cell long-read RNA sequencing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>long read scRNA-seq</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>long read single cell RNA sequencing</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2842</rdfs:seeAlso>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990009"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A full length single cell RNA sequencing assay in which barcoded full-length cDNA from individual cells is sequenced on a long read sequencer, so that single reads span entire transcript isoforms together with their cell barcode.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:30320766</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:32788667</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990009"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>long read single-cell RNA-seq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:37024980</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990009"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>single-cell long-read RNA sequencing</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:41563441</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990009"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget>long read scRNA-seq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:38787419</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990010 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990010">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0009810"/>
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990008"/>
+        <obo:IAO_0000115>A full length single nucleus RNA sequencing assay in which barcoded cDNA from individual nuclei is sequenced on a long read sequencer, so that single reads span entire transcript isoforms together with their nucleus barcode.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-09T12:00:00Z</dc:date>
+        <oboInOwl:hasExactSynonym>single-nucleus long-read RNA sequencing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>long read snRNA-seq</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>long read single nucleus RNA sequencing</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2842</rdfs:seeAlso>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990010"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A full length single nucleus RNA sequencing assay in which barcoded cDNA from individual nuclei is sequenced on a long read sequencer, so that single reads span entire transcript isoforms together with their nucleus barcode.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:35256815</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:40696189</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990010"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>single-nucleus long-read RNA sequencing</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>DOI:10.64898/2026.11.10.765759</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990010"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget>long read snRNA-seq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:39658200</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990011 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990011">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990008"/>
+        <obo:IAO_0000115>An RNA sequencing assay in which full-length cDNA molecules are programmably concatenated into long arrays that are sequenced as single HiFi reads on a PacBio long read sequencer and computationally split back into individual transcripts, increasing isoform-level read throughput. Applicable to bulk and single-cell cDNA libraries.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-09T12:00:00Z</dc:date>
+        <oboInOwl:hasDbXref>DOI:10.1038/s41587-023-01815-7</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>https://www.pacb.com/technology/kinnex/</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>MAS-Seq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>MAS-seq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>multiplexed arrays isoform sequencing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasNarrowSynonym>Kinnex full-length RNA</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasNarrowSynonym>Kinnex single-cell RNA</oboInOwl:hasNarrowSynonym>
+        <rdfs:label>MAS-ISO-seq</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2842</rdfs:seeAlso>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990011"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>An RNA sequencing assay in which full-length cDNA molecules are programmably concatenated into long arrays that are sequenced as single HiFi reads on a PacBio long read sequencer and computationally split back into individual transcripts, increasing isoform-level read throughput. Applicable to bulk and single-cell cDNA libraries.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:37291427</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:40630932</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:41742281</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990011"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>MAS-Seq</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:40630932</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990011"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>multiplexed arrays isoform sequencing</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:37291427</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990011"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym"/>
+        <owl:annotatedTarget>Kinnex full-length RNA</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:40630932</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990011"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym"/>
+        <owl:annotatedTarget>Kinnex single-cell RNA</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>https://www.pacb.com/technology/kinnex/</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990012 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990012">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990009"/>
+        <obo:IAO_0000115>A single cell RNA sequencing method that barcodes single cells by microfluidics and sequences barcoded full-length cDNA on a long read sequencer, assigning full-length RNA isoforms to cell types identified from short-read 3&apos; data.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-09T12:00:00Z</dc:date>
+        <oboInOwl:hasDbXref>DOI:10.1038/nbt.4259</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>ScISOr-seq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>scISOr-seq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>single-cell isoform RNA sequencing</oboInOwl:hasExactSynonym>
+        <rdfs:label>ScISOr-Seq</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2842</rdfs:seeAlso>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990012"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A single cell RNA sequencing method that barcodes single cells by microfluidics and sequences barcoded full-length cDNA on a long read sequencer, assigning full-length RNA isoforms to cell types identified from short-read 3&apos; data.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:30320766</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:38787419</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990012"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>single-cell isoform RNA sequencing</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:30320766</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990013 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990013">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990010"/>
+        <obo:IAO_0000115>A single nucleus RNA sequencing method that barcodes nuclei by microfluidics, removes PCR artifacts, enriches barcoded cDNA for exon-containing molecules and sequences full-length cDNA on a long read sequencer, giving cell-type-specific RNA isoform data from frozen tissue.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-09T12:00:00Z</dc:date>
+        <oboInOwl:hasDbXref>DOI:10.1038/s41587-022-01231-3</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>SnISOr-seq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>single-nuclei isoform RNA sequencing</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>single-nucleus isoform RNA sequencing</oboInOwl:hasExactSynonym>
+        <rdfs:label>SnISOr-Seq</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2842</rdfs:seeAlso>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990013"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A single nucleus RNA sequencing method that barcodes nuclei by microfluidics, removes PCR artifacts, enriches barcoded cDNA for exon-containing molecules and sequences full-length cDNA on a long read sequencer, giving cell-type-specific RNA isoform data from frozen tissue.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:35256815</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:40696189</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990013"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>single-nuclei isoform RNA sequencing</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:35256815</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990014 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990014">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0030059"/>
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990013"/>
+        <obo:IAO_0000115>A single nucleus multimodal assay that combines SnISOr-Seq (long read sequencing of barcoded full-length cDNA) with assay for transposase-accessible chromatin from the same nuclei, using the 10x multiome workflow, measuring RNA isoform usage and chromatin accessibility together in frozen tissue.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-11-09T12:00:00Z</dc:date>
+        <oboInOwl:hasDbXref>DOI:10.1038/s41587-025-02734-5</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>DOI:10.1101/2024.02.24.581897</oboInOwl:hasDbXref>
+        <oboInOwl:hasExactSynonym>ScISOr-ATAC-seq</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>single-cell isoform RNA sequencing and assay for transposase accessible chromatin</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>single-cell isoform RNA sequencing and ATAC</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>ScISOr-ATAC</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2842</rdfs:seeAlso>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990014"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A single nucleus multimodal assay that combines SnISOr-Seq (long read sequencing of barcoded full-length cDNA) with assay for transposase-accessible chromatin from the same nuclei, using the 10x multiome workflow, measuring RNA isoform usage and chromatin accessibility together in frozen tissue.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:35256815</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:40696189</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990014"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>single-cell isoform RNA sequencing and assay for transposase accessible chromatin</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:40696189</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990014"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget>single-cell isoform RNA sequencing and ATAC</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:40696189</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
@@ -677946,27 +678350,39 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000967</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000967</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
         <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
         <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_2045376</obo:IAO_0100001>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001565</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:2045376</efo:reason_for_obsolescence>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001565</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001001</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001001</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
         <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000964</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
         <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000964</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000967</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000967</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_2045321</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:2045321</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
@@ -677994,27 +678410,9 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001001</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001001</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
         <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000967</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
         <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000967</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_2045321</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:2045321</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001001</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001001</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
@@ -678024,9 +678422,15 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001565</obo:IAO_0100001>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_2045376</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001565</efo:reason_for_obsolescence>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:2045376</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001001</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001001</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     
