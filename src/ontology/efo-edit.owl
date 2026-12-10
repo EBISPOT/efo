@@ -418059,7 +418059,7 @@ Smart-seq3 is a continuation and improvement of the Smart-seq technology, specif
     <!-- http://www.ebi.ac.uk/efo/EFO_0022840 -->
 
     <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0022840">
-        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0002699"/>
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990002"/>
         <obo:IAO_0000115>The Illumina NovaSeq X is a high-throughput sequencing machine developed by Illumina.</obo:IAO_0000115>
         <dc:creator>Zoe May Pendlington</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-08-08T13:01:38Z</dc:date>
@@ -418071,7 +418071,7 @@ Smart-seq3 is a continuation and improvement of the Smart-seq technology, specif
     <!-- http://www.ebi.ac.uk/efo/EFO_0022841 -->
 
     <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0022841">
-        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0002699"/>
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990002"/>
         <obo:IAO_0000115>The Illumina NovaSeq X Plus is a high-throughput sequencing machine developed by Illumina.</obo:IAO_0000115>
         <dc:creator>Zoe May Pendlington</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-08-08T13:10:10Z</dc:date>
@@ -492040,6 +492040,77 @@ Smart-seq3 is a continuation and improvement of the Smart-seq technology, specif
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
         <owl:annotatedTarget>single-cell isoform RNA sequencing and ATAC</owl:annotatedTarget>
         <oboInOwl:hasDbXref>PMID:40696189</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990001 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990001">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0003744"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/RO_0000057"/>
+                <owl:someValuesFrom rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990002"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A whole genome shotgun sequencing assay in which intact genomic DNA is tagmented by transposomes bound to a patterned flow cell, without separate library preparation, so that clusters derived from the same DNA molecule form in neighboring nanowells. The spatial proximity of these clusters is used during analysis to link short reads to their original long DNA molecule.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-10T12:00:00Z</dc:date>
+        <oboInOwl:hasBroadSynonym>Illumina TruPath</oboInOwl:hasBroadSynonym>
+        <oboInOwl:hasExactSynonym>TruPath Genome</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasRelatedSynonym>constellation mapped read technology</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasRelatedSynonym>proximity mapped read technology</oboInOwl:hasRelatedSynonym>
+        <rdfs:comment>Commercial assay launched by Illumina in February 2026. Previously described as &quot;constellation mapped read technology&quot;. Runs only on NovaSeq X Series instruments with TruPath-specific C2 or C8 flow cells; secondary analysis uses DRAGEN Germline.</rdfs:comment>
+        <rdfs:label>Illumina TruPath Genome</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2866</rdfs:seeAlso>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990001"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A whole genome shotgun sequencing assay in which intact genomic DNA is tagmented by transposomes bound to a patterned flow cell, without separate library preparation, so that clusters derived from the same DNA molecule form in neighboring nanowells. The spatial proximity of these clusters is used during analysis to link short reads to their original long DNA molecule.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>DOI:10.1038/s41525-026-00610-y</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:41282657</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:42838965</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990001"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>TruPath Genome</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:42838965</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990001"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget>constellation mapped read technology</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:41282657</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990001"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget>proximity mapped read technology</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:42792914</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990002 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990002">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0002699"/>
+        <obo:IAO_0000115>A high throughput sequencer manufactured by Illumina that belongs to the NovaSeq X Series product line, comprising the Illumina NovaSeq X and Illumina NovaSeq X Plus instruments.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-10T12:00:00Z</dc:date>
+        <oboInOwl:hasExactSynonym>NovaSeq X Series</oboInOwl:hasExactSynonym>
+        <rdfs:label>Illumina NovaSeq X Series</rdfs:label>
+        <rdfs:seeAlso>https://github.com/EBISPOT/efo/issues/2866</rdfs:seeAlso>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990002"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A high throughput sequencer manufactured by Illumina that belongs to the NovaSeq X Series product line, comprising the Illumina NovaSeq X and Illumina NovaSeq X Plus instruments.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:40437619</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:42206012</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
@@ -678350,9 +678421,27 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001001</obo:IAO_0100001>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001017</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001001</efo:reason_for_obsolescence>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001017</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000992</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000992</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000967</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000967</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
@@ -678368,33 +678457,9 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000967</obo:IAO_0100001>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001565</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000967</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001017</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001017</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0010499</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0010499</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000967</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000967</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000964</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000964</efo:reason_for_obsolescence>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001565</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
@@ -678404,33 +678469,39 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001565</obo:IAO_0100001>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000964</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001565</efo:reason_for_obsolescence>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000964</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000967</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000967</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000992</obo:IAO_0100001>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001001</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000992</efo:reason_for_obsolescence>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001001</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0010499</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0010499</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
         <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_2045321</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
         <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:2045321</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     
