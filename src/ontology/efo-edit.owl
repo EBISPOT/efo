@@ -307251,7 +307251,7 @@ label: granulocyte colony-stimulating factor measurement</efo:reason_for_obsoles
     <!-- http://www.ebi.ac.uk/efo/EFO_0008355 -->
 
     <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0008355">
-        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0008111"/>
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990001"/>
         <obo:IAO_0000115>quantification of the amount of heme iron acquired through dietary intake</obo:IAO_0000115>
         <obo:IAO_0000117>Dani Welter</obo:IAO_0000117>
         <oboInOwl:hasDbXref>PMID:23386860</oboInOwl:hasDbXref>
@@ -492162,6 +492162,32 @@ Smart-seq3 is a continuation and improvement of the Smart-seq technology, specif
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
         <owl:annotatedTarget>EpiLC</owl:annotatedTarget>
         <oboInOwl:hasDbXref>PMID:21820164</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990001 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990001">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0008111"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/CHEBI_18248"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>Quantification of the amount of iron acquired through dietary intake.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <obo:IAO_0000233>https://github.com/EBISPOT/efo/issues/2683</obo:IAO_0000233>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-14T12:00:00Z</dc:date>
+        <rdfs:label>dietary iron intake measurement</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990001"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Quantification of the amount of iron acquired through dietary intake.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:23046549</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:39683541</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
@@ -678472,9 +678498,9 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </owl:Class>
     <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_2045321</obo:IAO_0100001>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000967</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:2045321</efo:reason_for_obsolescence>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000967</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
@@ -678487,48 +678513,6 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
         <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000967</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000967</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000992</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000992</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000964</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000964</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001565</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001565</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000967</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000967</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0010499</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0010499</efo:reason_for_obsolescence>
-        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
-    </rdf:Description>
-    <rdf:Description>
-        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001001</obo:IAO_0100001>
-        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
-        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001001</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
@@ -678538,9 +678522,27 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000967</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000967</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001565</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001565</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
         <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0001547</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
         <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0001547</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_2045321</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:2045321</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
@@ -678550,9 +678552,33 @@ Use: http://purl.obolibrary.org/obo/HP_0007773</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_VT0010499</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:VT0010499</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
         <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001017</obo:IAO_0100001>
         <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
         <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001017</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1001001</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1001001</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000964</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000964</efo:reason_for_obsolescence>
+        <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
+    </rdf:Description>
+    <rdf:Description>
+        <obo:IAO_0100001>http://purl.obolibrary.org/obo/OBA_1000992</obo:IAO_0100001>
+        <efo:obsoleted_in_version>3.77.0</efo:obsoleted_in_version>
+        <efo:reason_for_obsolescence>Project to replace EFO measurement branch with enriched OBA branch. Please use: OBA:1000992</efo:reason_for_obsolescence>
         <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     </rdf:Description>
     
