@@ -11,17 +11,17 @@
      \/__/         \/__/         \/__/    
 
 EFO - Release Notes
-Experimental Factor Ontology version 3.96.0
-Date Released: 11th November 2026
-Class Count: 94,705
+Experimental Factor Ontology version 3.97.0
+Date Released: 17th December 2026
+Class Count: 94,738
 
 Summary:
 
-EFO 3.96.0 contains terms to cater for users, such as the GWAS Catalog, Open Targets, and more.
+EFO 3.97.0 contains terms to cater for users, such as the GWAS Catalog, Open Targets, and more.
 
-Number of classes changed: 120
-Number of classes added: 58
-Number of classes obsoleted: 19
+Number of classes changed: 192
+Number of classes added: 38
+Number of classes obsoleted: 125
  
 
 ----------------------------------
@@ -38,283 +38,181 @@ Number of classes obsoleted: 19
 
 @Classes new to this version
 
-Class: http://purl.obolibrary.org/obo/MONDO_0012477
-Label(s): retinitis pigmentosa 33 
-+ 'retinitis pigmentosa 33' SubClassOf 'retinitis pigmentosa'
-+ 'retinitis pigmentosa 33' SubClassOf 'SNRNP200-related dominant retinopathy'
+Class: http://www.ebi.ac.uk/efo/EFO_0920162
+Label(s): EM-seq 
++ 'EM-seq' SubClassOf 'methylation profiling by high throughput sequencing'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0016823
-Label(s): mycetoma 
-+ 'mycetoma' SubClassOf 'infectious disease'
-+ 'mycetoma' SubClassOf 'disease has location' some 'hypodermis'
-+ 'mycetoma' SubClassOf 'subcutaneous tissue disorder'
+Class: http://www.ebi.ac.uk/efo/EFO_0920160
+Label(s): MutaSeq 
++ 'MutaSeq' SubClassOf 'Smart-seq2'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0979244
-Label(s): Diamond-Blackfan anemia 22 
-+ 'Diamond-Blackfan anemia 22' SubClassOf 'Diamond-Blackfan anemia'
+Class: http://www.ebi.ac.uk/efo/EFO_0920167
+Label(s): MAS-ISO-seq 
++ 'MAS-ISO-seq' SubClassOf 'long read RNA sequencing'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0001293
-Label(s): subglottis cancer 
-+ 'subglottis cancer' SubClassOf 'subglottis neoplasm'
-+ 'subglottis cancer' SubClassOf 'larynx cancer'
-+ 'subglottis cancer' EquivalentTo 'cancer' and ('disease has location' some 'subglottis')
+Class: http://purl.obolibrary.org/obo/OBI_0002571
+Label(s): polyA-selected RNA sequencing assay 
++ 'polyA-selected RNA sequencing assay' SubClassOf 'has_input' some 'polyA RNA extract'
++ 'polyA-selected RNA sequencing assay' SubClassOf 'transcription profiling by high throughput sequencing'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0700519
-Label(s): acute hepatic porphyria 
-+ 'acute hepatic porphyria' SubClassOf 'hepatic porphyria'
+Class: http://purl.obolibrary.org/obo/GO_0006729
+Label(s): tetrahydrobiopterin biosynthetic process 
++ 'tetrahydrobiopterin biosynthetic process' SubClassOf 'Tetrahydrobiopterin (BH4) synthesis, recycling, salvage and regulation'
++ 'tetrahydrobiopterin biosynthetic process' SubClassOf 'biosynthetic process'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0700518
-Label(s): neurovisceral and phototoxic porphyria 
-+ 'neurovisceral and phototoxic porphyria' SubClassOf 'neurovisceral porphyria'
-+ 'neurovisceral and phototoxic porphyria' SubClassOf 'phototoxic porphyria'
+Class: http://purl.obolibrary.org/obo/MONDO_1060332
+Label(s): autoimmune lymphoproliferative syndrome with somatic FAS mutation 
++ 'autoimmune lymphoproliferative syndrome with somatic FAS mutation' SubClassOf 'autoimmune lymphoproliferative syndrome type 1'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0700369
-Label(s): FEZF2-related neurodevelopmental disorder 
-+ 'FEZF2-related neurodevelopmental disorder' SubClassOf 'Mendelian neurodevelopmental disorder'
+Class: http://purl.obolibrary.org/obo/MONDO_1060331
+Label(s): DPP9-related autosomal dominant immune disorder 
++ 'DPP9-related autosomal dominant immune disorder' SubClassOf 'autosomal dominant disease'
++ 'DPP9-related autosomal dominant immune disorder' SubClassOf 'immunodeficiency disease'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0011881
-Label(s): keratosis palmoplantaris striata 3 
-+ 'keratosis palmoplantaris striata 3' SubClassOf 'striate palmoplantar keratoderma'
+Class: http://purl.obolibrary.org/obo/MONDO_1060330
+Label(s): autoimmune lymphoproliferative syndrome 
++ 'autoimmune lymphoproliferative syndrome' SubClassOf 'neoplastic syndrome'
++ 'autoimmune lymphoproliferative syndrome' SubClassOf 'hematologic disorder'
++ 'autoimmune lymphoproliferative syndrome' SubClassOf 'autoimmune disease'
++ 'autoimmune lymphoproliferative syndrome' SubClassOf 'lymphoproliferative syndrome'
 
-Class: http://purl.obolibrary.org/obo/UBERON_0036068
-Label(s): subglottis 
-+ 'subglottis' SubClassOf 'part_of' some 'larynx'
-+ 'subglottis' SubClassOf 'anatomical structure'
-+ 'subglottis' SubClassOf 'part_of' some 'respiratory tract'
+Class: http://purl.obolibrary.org/obo/MONDO_1060328
+Label(s): male infertility due to fertilization failure 
++ 'male infertility due to fertilization failure' SubClassOf 'male infertility'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0044207
-Label(s): specific granule deficiency 1 
-+ 'specific granule deficiency 1' SubClassOf 'specific granule deficiency'
+Class: http://purl.obolibrary.org/obo/MONDO_1060327
+Label(s): RNU4-2-related autosomal recessive neurodevelopmental disorder 
++ 'RNU4-2-related autosomal recessive neurodevelopmental disorder' SubClassOf 'autosomal recessive disease'
++ 'RNU4-2-related autosomal recessive neurodevelopmental disorder' SubClassOf 'syndromic complex neurodevelopmental disorder'
++ 'RNU4-2-related autosomal recessive neurodevelopmental disorder' SubClassOf 'Mendelian neurodevelopmental disorder'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0971008
-Label(s): amyloidosis, hereditary systemic 3 
-+ 'amyloidosis, hereditary systemic 3' SubClassOf 'familial amyloid neuropathy'
+Class: http://www.ebi.ac.uk/efo/EFO_0920166
+Label(s): long read single nucleus RNA sequencing 
++ 'long read single nucleus RNA sequencing' SubClassOf 'full length single nucleus RNA sequencing'
++ 'long read single nucleus RNA sequencing' SubClassOf 'long read RNA sequencing'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0800139
-Label(s): immunodysregulation with variable immunodeficiency and autoimmunity 
-+ 'immunodysregulation with variable immunodeficiency and autoimmunity' SubClassOf 'non-SCID combined immunodeficiency'
-+ 'immunodysregulation with variable immunodeficiency and autoimmunity' SubClassOf 'has modifier' some 'Autosomal recessive inheritance'
-+ 'immunodysregulation with variable immunodeficiency and autoimmunity' SubClassOf 'inborn error of immunity'
-+ 'immunodysregulation with variable immunodeficiency and autoimmunity' SubClassOf 'has modifier' some 'Autosomal dominant inheritance'
+Class: http://www.ebi.ac.uk/efo/EFO_0920170
+Label(s): ScISOr-ATAC 
++ 'ScISOr-ATAC' SubClassOf 'SnISOr-Seq'
++ 'ScISOr-ATAC' SubClassOf '10x multiome'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0800098
-Label(s): SNRNP200-related dominant retinopathy 
-+ 'SNRNP200-related dominant retinopathy' SubClassOf 'inherited retinal dystrophy'
+Class: http://purl.obolibrary.org/obo/MONDO_0024538
+Label(s): basal ganglia calcification, idiopathic, 1 
++ 'basal ganglia calcification, idiopathic, 1' SubClassOf 'autosomal dominant disease'
++ 'basal ganglia calcification, idiopathic, 1' SubClassOf 'idiopathic disease'
++ 'basal ganglia calcification, idiopathic, 1' SubClassOf 'bilateral striopallidodentate calcinosis'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0000933
-Label(s): subglottis neoplasm 
-+ 'subglottis neoplasm' SubClassOf 'laryngeal neoplasm'
-+ 'subglottis neoplasm' SubClassOf 'disease has location' some 'subglottis'
-+ 'subglottis neoplasm' EquivalentTo 'neoplasm' and ('disease has location' some 'subglottis')
+Class: http://www.ebi.ac.uk/efo/EFO_0920171
+Label(s): Illumina TruPath Genome 
++ 'Illumina TruPath Genome' SubClassOf 'assay by high throughput sequencer'
++ 'Illumina TruPath Genome' SubClassOf 'whole genome shotgun sequencing'
++ 'Illumina TruPath Genome' SubClassOf 'has_participant' some 'Illumina NovaSeq X Series'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0021530
-Label(s): benign neoplasm of subglottis 
-+ 'benign neoplasm of subglottis' EquivalentTo 'benign neoplasm' and ('disease has location' some 'subglottis')
-+ 'benign neoplasm of subglottis' SubClassOf 'subglottis neoplasm'
-+ 'benign neoplasm of subglottis' SubClassOf 'benign laryngeal neoplasm'
+Class: http://purl.obolibrary.org/obo/OBI_0003708
+Label(s): infrared gas analyzer 
++ 'infrared gas analyzer' SubClassOf 'processed material entity'
++ 'infrared gas analyzer' SubClassOf 'instrument'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0957477
-Label(s): MYT1L-related developmental delay-intellectual disability-obesity syndrome 
-+ 'MYT1L-related developmental delay-intellectual disability-obesity syndrome' SubClassOf 'syndromic disease'
+Class: http://purl.obolibrary.org/obo/MONDO_1060325
+Label(s): Robinow syndrome, autosomal recessive 1 
++ 'Robinow syndrome, autosomal recessive 1' SubClassOf 'autosomal recessive Robinow syndrome'
 
-Class: http://www.ebi.ac.uk/efo/EFO_0920156
-Label(s): end-stage retinitis pigmentosa 
-+ 'end-stage retinitis pigmentosa' SubClassOf 'retinitis pigmentosa'
+Class: http://purl.obolibrary.org/obo/MONDO_1060329
+Label(s): immune dysregulation with autoimmunity, immunodeficiency, and lymphoproliferation 
++ 'immune dysregulation with autoimmunity, immunodeficiency, and lymphoproliferation' SubClassOf 'hereditary autoimmune lymphoproliferative syndrome'
++ 'immune dysregulation with autoimmunity, immunodeficiency, and lymphoproliferation' SubClassOf 'autoimmune lymphoproliferative syndrome due to CTLA4 haploinsufficiency'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0009050
-Label(s): Cushing disease due to pituitary adenoma 
-+ 'Cushing disease due to pituitary adenoma' SubClassOf 'familial isolated pituitary adenoma'
-+ 'Cushing disease due to pituitary adenoma' SubClassOf 'functioning pituitary gland adenoma'
-+ 'Cushing disease due to pituitary adenoma' SubClassOf 'ACTH-dependent Cushing syndrome'
-+ 'Cushing disease due to pituitary adenoma' SubClassOf 'adrenal gland neoplasm'
-+ 'Cushing disease due to pituitary adenoma' SubClassOf 'hyperpituitarism'
+Class: http://purl.obolibrary.org/obo/MONDO_0976301
+Label(s): cardiovascular-kidney-metabolic syndrome 
++ 'cardiovascular-kidney-metabolic syndrome' SubClassOf 'syndromic disease'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0033969
-Label(s): inflammatory bowel disease-recurrent sinopulmonary infections syndrome 
-+ 'inflammatory bowel disease-recurrent sinopulmonary infections syndrome' SubClassOf 'inborn error of immunity'
+Class: http://www.ebi.ac.uk/efo/EFO_0920181
+Label(s): snmCAT-seq 
++ 'snmCAT-seq' SubClassOf 'methylation profiling by high throughput sequencing'
++ 'snmCAT-seq' SubClassOf 'mCT-seq'
++ 'snmCAT-seq' SubClassOf 'NOME-Seq'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0850130
-Label(s): gastroesophageal adenocarcinoma 
-+ 'gastroesophageal adenocarcinoma' SubClassOf 'adenocarcinoma'
+Class: http://www.ebi.ac.uk/efo/EFO_0920180
+Label(s): Walz GFS-3000 
++ 'Walz GFS-3000' SubClassOf 'infrared gas analyzer'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0004358
-Label(s): subglottis carcinoma 
-+ 'subglottis carcinoma' SubClassOf 'laryngeal carcinoma'
-+ 'subglottis carcinoma' EquivalentTo 'carcinoma' and ('disease has location' some 'subglottis')
-+ 'subglottis carcinoma' SubClassOf 'subglottis cancer'
+Class: http://www.ebi.ac.uk/efo/EFO_0920179
+Label(s): CID Bio-Science CI-340 
++ 'CID Bio-Science CI-340' SubClassOf 'infrared gas analyzer'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0004291
-Label(s): subglottis squamous cell carcinoma 
-+ 'subglottis squamous cell carcinoma' SubClassOf 'subglottis carcinoma'
-+ 'subglottis squamous cell carcinoma' SubClassOf 'laryngeal squamous cell carcinoma'
-+ 'subglottis squamous cell carcinoma' EquivalentTo 'squamous cell carcinoma' and ('disease has location' some 'subglottis')
+Class: http://www.ebi.ac.uk/efo/EFO_0920178
+Label(s): ADC BioScientific LCpro T 
++ 'ADC BioScientific LCpro T' SubClassOf 'infrared gas analyzer'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0007122
-Label(s): anisocoria 
-+ 'anisocoria' SubClassOf 'hereditary disease'
+Class: http://www.ebi.ac.uk/efo/EFO_0920177
+Label(s): PP Systems CIRAS-4 
++ 'PP Systems CIRAS-4' SubClassOf 'infrared gas analyzer'
 
-Class: http://purl.obolibrary.org/obo/MONDO_1060323
-Label(s): HSPD1-related neurologic disorder 
-+ 'HSPD1-related neurologic disorder' SubClassOf 'hereditary neurological disease'
+Class: http://www.ebi.ac.uk/efo/EFO_0920176
+Label(s): LI-COR LI-6800 
++ 'LI-COR LI-6800' SubClassOf 'infrared gas analyzer'
 
-Class: http://purl.obolibrary.org/obo/MONDO_1060318
-Label(s): isolated immunodeficiency, TKFC-related 
-+ 'isolated immunodeficiency, TKFC-related' SubClassOf 'immunodeficiency disease'
+Class: http://www.ebi.ac.uk/efo/EFO_0920175
+Label(s): dietary iron intake measurement 
++ 'dietary iron intake measurement' SubClassOf 'is_about' some 'iron atom'
++ 'dietary iron intake measurement' SubClassOf 'diet measurement'
 
-Class: http://purl.obolibrary.org/obo/MONDO_1060317
-Label(s): combined immunodeficiency with epigenetic dysfunction, ASXL1-related 
-+ 'combined immunodeficiency with epigenetic dysfunction, ASXL1-related' SubClassOf 'combined immunodeficiency'
+Class: http://www.ebi.ac.uk/efo/EFO_0920174
+Label(s): epiblast-like cell 
++ 'epiblast-like cell' SubClassOf 'experimental cell'
++ 'epiblast-like cell' SubClassOf 'stem cell on CELLxGENE CellGuide'
 
-Class: http://purl.obolibrary.org/obo/MONDO_1060310
-Label(s): MAGIS syndrome, GNAI2-related 
-+ 'MAGIS syndrome, GNAI2-related' SubClassOf 'inborn error of immunity'
-+ 'MAGIS syndrome, GNAI2-related' SubClassOf 'syndromic disease'
-+ 'MAGIS syndrome, GNAI2-related' SubClassOf 'autosomal dominant disease'
+Class: http://www.ebi.ac.uk/efo/EFO_0920173
+Label(s): epiblast-derived stem cell 
++ 'epiblast-derived stem cell' SubClassOf 'stem cell on CELLxGENE CellGuide'
++ 'epiblast-derived stem cell' SubClassOf 'experimental cell'
 
-Class: http://purl.obolibrary.org/obo/MONDO_1060300
-Label(s): VWF-related von Willebrand disease with decreased platelet tethering 
-+ 'VWF-related von Willebrand disease with decreased platelet tethering' SubClassOf 'von Willebrand disease 2'
+Class: http://www.ebi.ac.uk/efo/EFO_0920172
+Label(s): Illumina NovaSeq X Series 
++ 'Illumina NovaSeq X Series' SubClassOf 'high throughput sequencer'
 
-Class: http://purl.obolibrary.org/obo/MONDO_1060294
-Label(s): metastatic malignant neoplasm from the breast 
-+ 'metastatic malignant neoplasm from the breast' SubClassOf 'metastatic malignant neoplasm'
-+ 'metastatic malignant neoplasm from the breast' SubClassOf 'breast cancer'
+Class: http://www.ebi.ac.uk/efo/EFO_0920169
+Label(s): SnISOr-Seq 
++ 'SnISOr-Seq' SubClassOf 'long read single nucleus RNA sequencing'
 
-Class: http://purl.obolibrary.org/obo/MONDO_1060291
-Label(s): isolated congenital long QT syndrome 
-+ 'isolated congenital long QT syndrome' SubClassOf 'familial long QT syndrome'
+Class: http://www.ebi.ac.uk/efo/EFO_0920168
+Label(s): ScISOr-Seq 
++ 'ScISOr-Seq' SubClassOf 'long read single cell RNA sequencing'
 
-Class: http://purl.obolibrary.org/obo/MONDO_1060284
-Label(s): exfoliation glaucoma 
-+ 'exfoliation glaucoma' SubClassOf 'secondary glaucoma'
-+ 'exfoliation glaucoma' SubClassOf 'open-angle glaucoma'
+Class: http://www.ebi.ac.uk/efo/EFO_0920165
+Label(s): long read single cell RNA sequencing 
++ 'long read single cell RNA sequencing' SubClassOf 'long read RNA sequencing'
++ 'long read single cell RNA sequencing' SubClassOf 'full length single cell RNA sequencing'
 
-Class: http://purl.obolibrary.org/obo/MONDO_1060194
-Label(s): FAS-related autoimmune lymphoproliferative immune disorder 
-+ 'FAS-related autoimmune lymphoproliferative immune disorder' SubClassOf 'predisposes towards' some 'non-Hodgkin lymphoma'
-+ 'FAS-related autoimmune lymphoproliferative immune disorder' SubClassOf 'predisposes towards' some 'Hodgkins lymphoma'
-+ 'FAS-related autoimmune lymphoproliferative immune disorder' SubClassOf 'autoimmune lymphoproliferative syndrome'
+Class: http://www.ebi.ac.uk/efo/EFO_0920164
+Label(s): long read RNA sequencing 
++ 'long read RNA sequencing' SubClassOf 'RNA-Seq'
++ 'long read RNA sequencing' SubClassOf 'assay by long read sequencer'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0850450
-Label(s): mixed phenotype acute leukemia with MLL rearranged 
-+ 'mixed phenotype acute leukemia with MLL rearranged' SubClassOf 'inherited acute myeloid leukemia'
-+ 'mixed phenotype acute leukemia with MLL rearranged' SubClassOf 'acute biphenotypic leukemia'
+Class: http://www.ebi.ac.uk/efo/EFO_0920163
+Label(s): DNA methylation profiling by long read sequencing 
++ 'DNA methylation profiling by long read sequencing' SubClassOf 'methylation profiling by high throughput sequencing'
++ 'DNA methylation profiling by long read sequencing' SubClassOf 'assay by long read sequencer'
 
-Class: http://purl.obolibrary.org/obo/MONDO_1060288
-Label(s): SETBP1-related neurodevelopmental disorder 
-+ 'SETBP1-related neurodevelopmental disorder' SubClassOf 'Mendelian neurodevelopmental disorder'
-+ 'SETBP1-related neurodevelopmental disorder' SubClassOf 'syndromic disease'
+Class: http://www.ebi.ac.uk/efo/EFO_0920161
+Label(s): ICELL8 3' library preparation 
++ 'ICELL8 3' library preparation' SubClassOf 'single cell library construction'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0100044
-Label(s): acrofrontofacionasal dysostosis 1 
-+ 'acrofrontofacionasal dysostosis 1' SubClassOf 'acrofrontofacionasal dysostosis'
+Class: http://www.ebi.ac.uk/efo/EFO_0920159
+Label(s): amount of HLA-DR cell surface expression 
++ 'amount of HLA-DR cell surface expression' SubClassOf 'protein measurement'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0004290
-Label(s): subglottis verrucous carcinoma 
-+ 'subglottis verrucous carcinoma' EquivalentTo 'verrucous carcinoma' and ('disease has location' some 'subglottis')
-+ 'subglottis verrucous carcinoma' SubClassOf 'larynx verrucous carcinoma'
-+ 'subglottis verrucous carcinoma' SubClassOf 'subglottis squamous cell carcinoma'
+Class: http://www.ebi.ac.uk/efo/EFO_0920158
+Label(s): amount of HLA-DQ cell surface expression 
++ 'amount of HLA-DQ cell surface expression' SubClassOf 'protein measurement'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0010381
-Label(s): Tn polyagglutination syndrome 
-+ 'Tn polyagglutination syndrome' SubClassOf 'hereditary disease'
+Class: http://www.ebi.ac.uk/efo/EFO_0920157
+Label(s): amount of HLA-DP cell surface expression 
++ 'amount of HLA-DP cell surface expression' SubClassOf 'protein measurement'
 
-Class: http://purl.obolibrary.org/obo/MONDO_0010763
-Label(s): spermatogenic failure, Y-linked, 1 
-+ 'spermatogenic failure, Y-linked, 1' SubClassOf 'spermatogenic failure'
-+ 'spermatogenic failure, Y-linked, 1' SubClassOf 'partial chromosome Y deletion'
-
-Class: http://purl.obolibrary.org/obo/HP_0011687
-Label(s): AV nodal tachycardia 
-+ 'AV nodal tachycardia' SubClassOf 'Supraventricular tachycardia'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0003115
-Label(s): subglottic hemangioma 
-+ 'subglottic hemangioma' SubClassOf 'benign neoplasm of subglottis'
-+ 'subglottic hemangioma' SubClassOf 'hemangioma'
-+ 'subglottic hemangioma' EquivalentTo 'hemangioma' and ('disease has location' some 'subglottis')
-
-Class: http://purl.obolibrary.org/obo/MONDO_0015395
-Label(s): congenital subglottic stenosis 
-+ 'congenital subglottic stenosis' SubClassOf 'disease has major feature' some 'Subglottic stenosis'
-+ 'congenital subglottic stenosis' SubClassOf 'disease has location' some 'subglottis'
-+ 'congenital subglottic stenosis' SubClassOf 'laryngeal disorder'
-
-Class: http://purl.obolibrary.org/obo/MONDO_1060292
-Label(s): acquired long QT syndrome 
-+ 'acquired long QT syndrome' SubClassOf 'cardiac rhythm disease'
-+ 'acquired long QT syndrome' SubClassOf 'heart conduction disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_1060298
-Label(s): VWF-related von Willebrand disease 
-+ 'VWF-related von Willebrand disease' SubClassOf 'hereditary von Willebrand disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_1060299
-Label(s): VWF-related quantitative von Willebrand disease 
-+ 'VWF-related quantitative von Willebrand disease' SubClassOf 'VWF-related von Willebrand disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_1060313
-Label(s): TBL1XR1-related disorder 
-+ 'TBL1XR1-related disorder' SubClassOf 'hereditary disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_1060319
-Label(s): ELP1-related medulloblastoma predisposition 
-+ 'ELP1-related medulloblastoma predisposition' SubClassOf 'predisposes towards' some 'medulloblastoma SHH activated'
-+ 'ELP1-related medulloblastoma predisposition' SubClassOf 'hereditary neoplastic syndrome'
-
-Class: http://purl.obolibrary.org/obo/MONDO_1060320
-Label(s): ALG2-related congenital disorder of glycosylation 
-+ 'ALG2-related congenital disorder of glycosylation' SubClassOf 'congenital disorder of glycosylation'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0850156
-Label(s): B-lymphoblastic leukemia/lymphoma MLL rearranged 
-+ 'B-lymphoblastic leukemia/lymphoma MLL rearranged' SubClassOf 'B-cell acute lymphoblastic leukemia'
-+ 'B-lymphoblastic leukemia/lymphoma MLL rearranged' SubClassOf 'B-lymphoblastic leukemia/lymphoma with recurrent genetic abnormality'
-
-Class: http://www.ebi.ac.uk/efo/EFO_0920155
-Label(s): polymerization assay 
-+ 'polymerization assay' SubClassOf 'assay'
-
-Class: http://www.ebi.ac.uk/efo/EFO_0920154
-Label(s): biochemical complementation assay 
-+ 'biochemical complementation assay' SubClassOf 'complementation assay'
-
-Class: http://www.ebi.ac.uk/efo/EFO_0920152
-Label(s): complementation assay 
-+ 'complementation assay' SubClassOf 'assay'
-
-Class: http://www.ebi.ac.uk/efo/EFO_0920153
-Label(s): genetic complementation assay 
-+ 'genetic complementation assay' SubClassOf 'complementation assay'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0043310
-Label(s): amaurosis fugax 
-+ 'amaurosis fugax' SubClassOf 'blindness (disorder)'
-+ 'amaurosis fugax' SubClassOf 'disease arises from feature' some 'retinal ischemia'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0700295
-Label(s): leukodystrophy, demyelinating, adult-onset, autosomal dominant, typical 
-+ 'leukodystrophy, demyelinating, adult-onset, autosomal dominant, typical' SubClassOf 'adult-onset autosomal dominant demyelinating leukodystrophy'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0009988
-Label(s): retinoschisis of fovea 
-+ 'retinoschisis of fovea' SubClassOf 'inherited retinal dystrophy'
-+ 'retinoschisis of fovea' SubClassOf 'retinoschisis'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0700516
-Label(s): phototoxic porphyria 
-+ 'phototoxic porphyria' SubClassOf 'photosensitivity disease'
-+ 'phototoxic porphyria' SubClassOf 'hereditary photodermatosis'
-+ 'phototoxic porphyria' SubClassOf 'inherited porphyria'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0700517
-Label(s): neurovisceral porphyria 
-+ 'neurovisceral porphyria' SubClassOf 'inherited porphyria'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0700520
-Label(s): homozygous dominant acute intermittent porphyria 
-+ 'homozygous dominant acute intermittent porphyria' SubClassOf 'HMBS-related neurovisceral porphyria'
-+ 'homozygous dominant acute intermittent porphyria' SubClassOf 'autosomal recessive disease'
+Class: http://purl.obolibrary.org/obo/MONDO_0002552
+Label(s): vascular myelopathy 
++ 'vascular myelopathy' SubClassOf 'spinal cord disorder'
 
 ----------------------------------
 
@@ -322,602 +220,971 @@ Label(s): homozygous dominant acute intermittent porphyria
 
 @Classes modified from previous
 
-Class: http://www.ebi.ac.uk/efo/EFO_0007798
-Label(s): linguistic error measurement 
-- 'linguistic error measurement' SubClassOf 'is_about' some 'specific language impairment 5'
-+ 'linguistic error measurement' SubClassOf 'is_about' some 'language disorder'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0012526
-Label(s): hereditary angioedema type 3 
-- 'hereditary angioedema type 3' SubClassOf 'hereditary angioedema'
-+ 'hereditary angioedema type 3' SubClassOf 'hereditary angioedema with normal C1Inh'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0006639
-Label(s): adrenal cortex carcinoma 
-- 'adrenal cortex carcinoma' SubClassOf 'adrenal carcinoma'
-+ 'adrenal cortex carcinoma' SubClassOf 'retroperitoneum carcinoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0008668
-Label(s): von Willebrand disease 1 
-- 'von Willebrand disease 1' SubClassOf 'hereditary von Willebrand disease'
-+ 'von Willebrand disease 1' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060299
-
-Class: http://purl.obolibrary.org/obo/MONDO_0014548
-Label(s): long QT syndrome 14 
-- 'long QT syndrome 14' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 14' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
+Class: http://purl.obolibrary.org/obo/HP_0008846
+Label(s): Severe intrauterine growth retardation 
++ 'Severe intrauterine growth retardation' SubClassOf 'Fetal anomaly'
 
 Class: http://purl.obolibrary.org/obo/MONDO_0006329
 Label(s): olfactory neuroblastoma 
-+ 'olfactory neuroblastoma' SubClassOf 'central nervous system Ewing sarcoma/peripheral primitive neuroectodermal tumor'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0008703
-Label(s): acromesomelic dysplasia 2A 
-- 'acromesomelic dysplasia 2A' SubClassOf 'achondrogenesis'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0032756
-Label(s): long QT syndrome 8 
-- 'long QT syndrome 8' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 8' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
-
-Class: http://purl.obolibrary.org/obo/MONDO_0012738
-Label(s): long QT syndrome 11 
-- 'long QT syndrome 11' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 11' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
-
-Class: http://purl.obolibrary.org/obo/MONDO_0016691
-Label(s): pilocytic astrocytoma 
-- 'pilocytic astrocytoma' SubClassOf 'low-grade astrocytoma'
-+ 'pilocytic astrocytoma' SubClassOf 'low-grade astrocytoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0979233
-Label(s): immunodysregulation with variable immunodeficiency and autoimmunity 
-- 'immunodysregulation with variable immunodeficiency and autoimmunity' SubClassOf 'hereditary disease'
-- 'immunodysregulation with variable immunodeficiency and autoimmunity' SubClassOf 'inborn error of immunity'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0016685
-Label(s): low-grade astrocytoma 
-- 'low-grade astrocytoma' SubClassOf 'low grade astrocytic tumor'
-+ 'low-grade astrocytoma' SubClassOf 'low grade glioma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0016521
-Label(s): muscular pseudohypertrophy-hypothyroidism syndrome 
-- 'muscular pseudohypertrophy-hypothyroidism syndrome' SubClassOf 'syndromic disease'
-- 'muscular pseudohypertrophy-hypothyroidism syndrome' SubClassOf 'endocrine system disorder'
-+ 'muscular pseudohypertrophy-hypothyroidism syndrome' SubClassOf 'syndromic disease'
-+ 'muscular pseudohypertrophy-hypothyroidism syndrome' SubClassOf 'congenital hypothyroidism'
-+ 'muscular pseudohypertrophy-hypothyroidism syndrome' SubClassOf 'muscle tissue disorder'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0958333
-Label(s): thrombocytopenia 13, syndromic 
-+ 'thrombocytopenia 13, syndromic' SubClassOf 'inborn error of immunity'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0958226
-Label(s): leukoencephalopathy, porphyria-related 
-- 'leukoencephalopathy, porphyria-related' SubClassOf 'HMBS-related hepatic porphyria'
-+ 'leukoencephalopathy, porphyria-related' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700520
-
-Class: http://purl.obolibrary.org/obo/MONDO_0958224
-Label(s): encephalopathy, porphyria-related 
-- 'encephalopathy, porphyria-related' SubClassOf 'HMBS-related hepatic porphyria'
-+ 'encephalopathy, porphyria-related' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700520
-
-Class: http://purl.obolibrary.org/obo/MONDO_0980941
-Label(s): neurodevelopmental disorder with speech delay, movement abnormalities, and seizures 
-+ 'neurodevelopmental disorder with speech delay, movement abnormalities, and seizures' SubClassOf 'syndromic complex neurodevelopmental disorder'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0980940
-Label(s): neurodevelopmental disorder with hypotonia, epilepsy, and absent speech 
-+ 'neurodevelopmental disorder with hypotonia, epilepsy, and absent speech' SubClassOf 'syndromic complex neurodevelopmental disorder'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0012737
-Label(s): long QT syndrome 10 
-- 'long QT syndrome 10' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 10' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
-
-Class: http://purl.obolibrary.org/obo/MONDO_0700383
-Label(s): PPOX-related hepatic porphyria 
-- 'PPOX-related hepatic porphyria' SubClassOf 'hepatic porphyria'
-- 'PPOX-related hepatic porphyria' SubClassOf 'inherited porphyria'
-+ 'PPOX-related hepatic porphyria' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700518
-+ 'PPOX-related hepatic porphyria' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700519
-
-Class: http://purl.obolibrary.org/obo/MONDO_0012824
-Label(s): leukodystrophy, hypomyelinating, 4 
-+ 'leukodystrophy, hypomyelinating, 4' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060323
-
-Class: http://purl.obolibrary.org/obo/MONDO_0012871
-Label(s): Jervell and Lange-Nielsen syndrome 2 
-- 'Jervell and Lange-Nielsen syndrome 2' SubClassOf 'long QT syndrome 5'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0032915
-Label(s): long QT syndrome 16 
-- 'long QT syndrome 16' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 16' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
-
-Class: http://purl.obolibrary.org/obo/MONDO_0004202
-Label(s): adrenal medulla carcinoma 
-- 'adrenal medulla carcinoma' SubClassOf 'adrenal carcinoma'
-+ 'adrenal medulla carcinoma' SubClassOf 'retroperitoneum carcinoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0011933
-Label(s): ALG2-congenital disorder of glycosylation 
-+ 'ALG2-congenital disorder of glycosylation' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060320
-
-Class: http://purl.obolibrary.org/obo/MONDO_0005892
-Label(s): otitis media with effusion 
-- 'otitis media with effusion' SubClassOf 'chronic non-suppurative otitis media'
-+ 'otitis media with effusion' SubClassOf 'chronic non-suppurative otitis media'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0012736
-Label(s): long QT syndrome 9 
-- 'long QT syndrome 9' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 9' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
-
-Class: http://purl.obolibrary.org/obo/MONDO_0017895
-Label(s): familial papillary or follicular thyroid carcinoma 
-- 'familial papillary or follicular thyroid carcinoma' SubClassOf 'differentiated thyroid carcinoma'
-- 'familial papillary or follicular thyroid carcinoma' SubClassOf 'familial nonmedullary thyroid carcinoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0011532
-Label(s): hereditary spastic paraplegia 13 
-+ 'hereditary spastic paraplegia 13' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060323
-
-Class: http://purl.obolibrary.org/obo/MONDO_0005596
-Label(s): cystadenocarcinoma 
-- 'cystadenocarcinoma' SubClassOf 'adenocarcinoma'
-+ 'cystadenocarcinoma' SubClassOf 'adenocarcinoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0011213
-Label(s): Pierpont syndrome 
-+ 'Pierpont syndrome' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060313
-
-Class: http://purl.obolibrary.org/obo/MONDO_0005238
-Label(s): round cell liposarcoma 
-- 'round cell liposarcoma' SubClassOf 'myxoid/round cell liposarcoma'
-+ 'round cell liposarcoma' SubClassOf 'liposarcoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0013280
-Label(s): myxoid liposarcoma 
-- 'myxoid liposarcoma' SubClassOf 'myxoid/round cell liposarcoma'
-+ 'myxoid liposarcoma' SubClassOf 'liposarcoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0013000
-Label(s): porphyria due to ALA dehydratase deficiency 
-- 'porphyria due to ALA dehydratase deficiency' SubClassOf 'hepatic porphyria'
-- 'porphyria due to ALA dehydratase deficiency' SubClassOf 'inherited porphyria'
-+ 'porphyria due to ALA dehydratase deficiency' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700519
-+ 'porphyria due to ALA dehydratase deficiency' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700517
-
-Class: http://purl.obolibrary.org/obo/MONDO_0013062
-Label(s): long QT syndrome 12 
-- 'long QT syndrome 12' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 12' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
-
-Class: http://purl.obolibrary.org/obo/MONDO_0007369
-Label(s): hereditary coproporphyria 
-- 'hereditary coproporphyria' SubClassOf 'hepatic porphyria'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0013304
-Label(s): von Willebrand disease 2 
-- 'von Willebrand disease 2' SubClassOf 'hereditary von Willebrand disease'
-+ 'von Willebrand disease 2' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060298
-
-Class: http://purl.obolibrary.org/obo/MONDO_0800180
-Label(s): CPOX-related hereditary coproporphyria 
-- 'CPOX-related hereditary coproporphyria' SubClassOf 'inherited porphyria'
-+ 'CPOX-related hereditary coproporphyria' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700518
-+ 'CPOX-related hereditary coproporphyria' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700519
-
-Class: http://purl.obolibrary.org/obo/MONDO_0015816
-Label(s): indolent primary cutaneous T-cell lymphoma 
-- 'indolent primary cutaneous T-cell lymphoma' SubClassOf 'primary cutaneous T-cell lymphoma'
-+ 'indolent primary cutaneous T-cell lymphoma' SubClassOf 'primary cutaneous T-cell non-Hodgkin lymphoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0009902
-Label(s): cutaneous porphyria 
-- 'cutaneous porphyria' SubClassOf 'inherited porphyria'
-+ 'cutaneous porphyria' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700516
-
-Class: http://purl.obolibrary.org/obo/MONDO_0009842
-Label(s): Pelger-Huet-like anomaly and episodic fever with abdominal pain 
-- 'Pelger-Huet-like anomaly and episodic fever with abdominal pain' SubClassOf 'autoinflammatory syndrome'
-+ 'Pelger-Huet-like anomaly and episodic fever with abdominal pain' SubClassOf 'autoinflammatory syndrome'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0015630
-Label(s): von Willebrand disease type 2M 
-- 'von Willebrand disease type 2M' SubClassOf 'von Willebrand disease 2'
-+ 'von Willebrand disease type 2M' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060300
-
-Class: http://purl.obolibrary.org/obo/MONDO_0015628
-Label(s): von Willebrand disease type 2A 
-- 'von Willebrand disease type 2A' SubClassOf 'von Willebrand disease 2'
-+ 'von Willebrand disease type 2A' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060300
-
-Class: http://purl.obolibrary.org/obo/MONDO_0009691
-Label(s): mycosis fungoides 
-- 'mycosis fungoides' SubClassOf 'primary cutaneous T-cell non-Hodgkin lymphoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0000607
-Label(s): primary cutaneous T-cell non-Hodgkin lymphoma 
-- 'primary cutaneous T-cell non-Hodgkin lymphoma' SubClassOf 'primary cutaneous lymphoma'
-+ 'primary cutaneous T-cell non-Hodgkin lymphoma' SubClassOf 'primary cutaneous lymphoma'
-
-Class: http://www.ebi.ac.uk/efo/EFO_0007799
-Label(s): syntactic complexity measurement 
-- 'syntactic complexity measurement' SubClassOf 'is_about' some 'specific language impairment 5'
-+ 'syntactic complexity measurement' SubClassOf 'is_about' some 'language disorder'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0015071
-Label(s): middle ear neuroendocrine tumor 
-- 'middle ear neuroendocrine tumor' SubClassOf 'neoplasm of middle ear'
-+ 'middle ear neuroendocrine tumor' SubClassOf 'benign epithelial neoplasm'
-+ 'middle ear neuroendocrine tumor' SubClassOf 'benign endocrine neoplasm'
-+ 'middle ear neuroendocrine tumor' SubClassOf 'adenoma'
-+ 'middle ear neuroendocrine tumor' SubClassOf 'benign neoplasm of middle ear'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0009112
-Label(s): rhizomelic chondrodysplasia punctata type 2 
-- 'rhizomelic chondrodysplasia punctata type 2' SubClassOf 'rhizomelic chondrodysplasia punctata'
-- 'rhizomelic chondrodysplasia punctata type 2' SubClassOf 'glyceronephosphate O-acyltransferase deficiency'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0003219
-Label(s): gastroesophageal junction adenocarcinoma 
-- 'gastroesophageal junction adenocarcinoma' SubClassOf 'adenocarcinoma'
-+ 'gastroesophageal junction adenocarcinoma' SubClassOf http://purl.obolibrary.org/obo/MONDO_0850130
-
-Class: http://www.ebi.ac.uk/efo/EFO_0700060
-Label(s): Duchenne and Becker muscular dystrophy 
-- 'Duchenne and Becker muscular dystrophy' SubClassOf 'familial dilated cardiomyopathy'
-- 'Duchenne and Becker muscular dystrophy' SubClassOf 'progressive muscular dystrophy'
-+ 'Duchenne and Becker muscular dystrophy' SubClassOf http://www.w3.org/2002/07/owl#Thing
-
-Class: http://purl.obolibrary.org/obo/MONDO_0019896
-Label(s): Kleefstra syndrome due to 9q34 microdeletion 
-+ 'Kleefstra syndrome due to 9q34 microdeletion' EquivalentTo 'partial monosomy of the long arm of chromosome 9' and 'Kleefstra syndrome 1'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0017231
-Label(s): erythropoietic uroporphyria associated with myeloid malignancy 
-- 'erythropoietic uroporphyria associated with myeloid malignancy' SubClassOf 'inherited porphyria'
-+ 'erythropoietic uroporphyria associated with myeloid malignancy' SubClassOf 'acquired porphyria'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0019475
-Label(s): subcutaneous panniculitis-like T-cell lymphoma 
-- 'subcutaneous panniculitis-like T-cell lymphoma' SubClassOf 'mature T-cell and NK-cell non-Hodgkin lymphoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0010420
-Label(s): X-linked erythropoietic protoporphyria 
-+ 'X-linked erythropoietic protoporphyria' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700516
-
-Class: http://purl.obolibrary.org/obo/MONDO_0004573
-Label(s): ariboflavinosis 
-- 'ariboflavinosis' SubClassOf 'hereditary disease'
-- 'ariboflavinosis' SubClassOf 'nutritional deficiency disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0100498
-Label(s): UROD-related inherited porphyria 
-- 'UROD-related inherited porphyria' SubClassOf 'inherited porphyria'
-+ 'UROD-related inherited porphyria' SubClassOf 'hepatic porphyria'
-+ 'UROD-related inherited porphyria' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700516
-
-Class: http://purl.obolibrary.org/obo/MONDO_0100428
-Label(s): progressive bulbar palsy of childhood 
-+ 'progressive bulbar palsy of childhood' SubClassOf 'riboflavin transporter deficiency'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0019171
-Label(s): familial long QT syndrome 
-- 'familial long QT syndrome' SubClassOf 'syndromic disease'
-- 'familial long QT syndrome' SubClassOf 'hereditary disease'
-+ 'familial long QT syndrome' SubClassOf 'cardiogenetic rhythm disorder'
-+ 'familial long QT syndrome' SubClassOf 'heart conduction disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0019142
-Label(s): inherited porphyria 
-- 'inherited porphyria' SubClassOf 'hereditary photodermatosis'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0100382
-Label(s): acute myeloid leukemia, t(6;9)(p23;q34.1) 
-- 'acute myeloid leukemia, t(6;9)(p23;q34.1)' SubClassOf 'acute myeloid leukemia'
-+ 'acute myeloid leukemia, t(6;9)(p23;q34.1)' SubClassOf 'acute myeloid leukemia'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0100316
-Label(s): long QT syndrome 1 
-- 'long QT syndrome 1' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 1' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
-
-Class: http://purl.obolibrary.org/obo/MONDO_0015694
-Label(s): malignant melanoma of the mucosa 
-- 'malignant melanoma of the mucosa' SubClassOf 'disease has location' some 'mucosa'
-- 'malignant melanoma of the mucosa' EquivalentTo 'melanoma' and ('disease has location' some 'mucosa')
-- 'malignant melanoma of the mucosa' SubClassOf 'melanoma'
-
-Class: http://www.ebi.ac.uk/efo/EFO_0005138
-Label(s): acquired long QT syndrome 
-- 'acquired long QT syndrome' SubClassOf 'conduction system disorder'
-+ 'acquired long QT syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
-
-Class: http://purl.obolibrary.org/obo/MONDO_0100273
-Label(s): glyceronephosphate O-acyltransferase deficiency 
-- 'glyceronephosphate O-acyltransferase deficiency' SubClassOf 'disorder of plasmalogens biosynthesis'
-+ 'glyceronephosphate O-acyltransferase deficiency' SubClassOf 'rhizomelic chondrodysplasia punctata'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0010010
-Label(s): Schinzel-Giedion syndrome 
-+ 'Schinzel-Giedion syndrome' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060288
-
-Class: http://purl.obolibrary.org/obo/MONDO_0004114
-Label(s): urinary bladder small cell neuroendocrine carcinoma 
-- 'urinary bladder small cell neuroendocrine carcinoma' SubClassOf 'urinary bladder carcinoma'
-+ 'urinary bladder small cell neuroendocrine carcinoma' SubClassOf 'urinary bladder carcinoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0007109
-Label(s): congenital dyserythropoietic anemia type 3 
-+ 'congenital dyserythropoietic anemia type 3' SubClassOf 'autosomal dominant disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0021638
-Label(s): low grade astrocytic tumor 
-- 'low grade astrocytic tumor' SubClassOf 'astrocytic tumor'
-- 'low grade astrocytic tumor' SubClassOf 'low grade glioma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0035942
-Label(s): B-lymphoblastic leukemia/lymphoma with t(12;21)(p13.2;q22.1) 
-- 'B-lymphoblastic leukemia/lymphoma with t(12;21)(p13.2;q22.1)' SubClassOf 'B-lymphoblastic leukemia/lymphoma with recurrent genetic abnormality'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0035941
-Label(s): B-lymphoblastic leukemia/lymphoma with t(v;11q23.3) 
-- 'B-lymphoblastic leukemia/lymphoma with t(v;11q23.3)' SubClassOf 'B-lymphoblastic leukemia/lymphoma with recurrent genetic abnormality'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0013921
-Label(s): herpes simplex encephalitis, susceptibility to, 4 
-- 'herpes simplex encephalitis, susceptibility to, 4' SubClassOf 'inherited disease susceptibility'
-+ 'herpes simplex encephalitis, susceptibility to, 4' SubClassOf 'encephalitis, acute, infection-induced, susceptibility to'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0020847
-Label(s): intellectual disability, autosomal dominant 58 
-- 'intellectual disability, autosomal dominant 58' SubClassOf 'autosomal dominant non-syndromic intellectual disability'
-+ 'intellectual disability, autosomal dominant 58' SubClassOf 'intellectual disability, autosomal dominant'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0035642
-Label(s): mixed phenotype acute leukemia with t(v;11q23.3) 
-- 'mixed phenotype acute leukemia with t(v;11q23.3)' SubClassOf 'mixed phenotype acute leukemia'
-- 'mixed phenotype acute leukemia with t(v;11q23.3)' SubClassOf 'inherited acute myeloid leukemia'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0041448
-Label(s): metastasis from malignant tumor of colon 
-- 'metastasis from malignant tumor of colon' SubClassOf 'metastatic malignant neoplasm'
-+ 'metastasis from malignant tumor of colon' SubClassOf 'metastatic malignant neoplasm'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0014858
-Label(s): intellectual disability, autosomal dominant 43 
-- 'intellectual disability, autosomal dominant 43' SubClassOf 'autosomal dominant non-syndromic intellectual disability'
-+ 'intellectual disability, autosomal dominant 43' SubClassOf 'intellectual disability, autosomal dominant'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0014842
-Label(s): intellectual disability, autosomal dominant 41 
-- 'intellectual disability, autosomal dominant 41' SubClassOf 'autosomal dominant non-syndromic intellectual disability'
-+ 'intellectual disability, autosomal dominant 41' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060313
-+ 'intellectual disability, autosomal dominant 41' SubClassOf 'autosomal dominant non-syndromic intellectual disability'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0008890
-Label(s): progressive bulbar palsy 
-- 'progressive bulbar palsy' SubClassOf 'riboflavin transporter deficiency'
-+ 'progressive bulbar palsy' SubClassOf 'motor neuron disorder'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0013355
-Label(s): congenital dyserythropoietic anemia type 4 
-+ 'congenital dyserythropoietic anemia type 4' SubClassOf 'autosomal dominant disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0020561
-Label(s): myxoid/round cell liposarcoma 
-- 'myxoid/round cell liposarcoma' SubClassOf 'liposarcoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0013372
-Label(s): long QT syndrome 5 
-- 'long QT syndrome 5' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 5' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
-
-Class: http://purl.obolibrary.org/obo/MONDO_0020528
-Label(s): ACTH-dependent Cushing syndrome 
-- 'ACTH-dependent Cushing syndrome' SubClassOf 'hyperpituitarism'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0014682
-Label(s): thyroid cancer, nonmedullary, 5 
-- 'thyroid cancer, nonmedullary, 5' SubClassOf 'familial papillary or follicular thyroid carcinoma'
-+ 'thyroid cancer, nonmedullary, 5' SubClassOf 'familial nonmedullary thyroid carcinoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0014681
-Label(s): thyroid cancer, nonmedullary, 4 
-- 'thyroid cancer, nonmedullary, 4' SubClassOf 'familial papillary or follicular thyroid carcinoma'
-+ 'thyroid cancer, nonmedullary, 4' SubClassOf 'familial nonmedullary thyroid carcinoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0014550
-Label(s): long QT syndrome 15 
-- 'long QT syndrome 15' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 15' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
-
-Class: http://purl.obolibrary.org/obo/MONDO_0014482
-Label(s): intellectual disability, autosomal dominant 29 
-+ 'intellectual disability, autosomal dominant 29' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060288
-
-Class: http://purl.obolibrary.org/obo/MONDO_0008566
-Label(s): thyroid cancer, nonmedullary, 2 
-- 'thyroid cancer, nonmedullary, 2' SubClassOf 'familial papillary or follicular thyroid carcinoma'
-+ 'thyroid cancer, nonmedullary, 2' SubClassOf 'familial nonmedullary thyroid carcinoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0957577
-Label(s): variegate porphyria, childhood-onset 
-- 'variegate porphyria, childhood-onset' SubClassOf 'variegate porphyria'
-+ 'variegate porphyria, childhood-onset' SubClassOf 'PPOX-related hepatic porphyria'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0008294
-Label(s): acute intermittent porphyria 
-+ 'acute intermittent porphyria' SubClassOf 'autosomal dominant disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0008222
-Label(s): Andersen-Tawil syndrome 
-+ 'Andersen-Tawil syndrome' SubClassOf 'syndromic disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0014013
-Label(s): maternal riboflavin deficiency 
-- 'maternal riboflavin deficiency' SubClassOf 'ariboflavinosis'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0005102
-Label(s): undifferentiated (embryonal) sarcoma 
-- 'undifferentiated (embryonal) sarcoma' SubClassOf 'liver sarcoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0030917
-Label(s): intellectual disability, autosomal dominant 51 
-- 'intellectual disability, autosomal dominant 51' SubClassOf 'autosomal dominant non-syndromic intellectual disability'
-+ 'intellectual disability, autosomal dominant 51' SubClassOf 'intellectual disability, autosomal dominant'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0030916
-Label(s): intellectual disability, autosomal dominant 50 
-- 'intellectual disability, autosomal dominant 50' SubClassOf 'autosomal dominant non-syndromic intellectual disability'
-+ 'intellectual disability, autosomal dominant 50' SubClassOf 'intellectual disability, autosomal dominant'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0013920
-Label(s): herpes simplex encephalitis, susceptibility to, 3 
-- 'herpes simplex encephalitis, susceptibility to, 3' SubClassOf 'inherited disease susceptibility'
-+ 'herpes simplex encephalitis, susceptibility to, 3' SubClassOf 'encephalitis, acute, infection-induced, susceptibility to'
-+ 'herpes simplex encephalitis, susceptibility to, 3' SubClassOf 'immunodeficiency disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0004726
-Label(s): liver inflammatory myofibroblastic tumor 
-- 'liver inflammatory myofibroblastic tumor' SubClassOf 'liver and intrahepatic bile duct neoplasm'
-+ 'liver inflammatory myofibroblastic tumor' SubClassOf 'liver and intrahepatic bile duct neoplasm'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0003987
-Label(s): lung lymphoma 
-- 'lung lymphoma' SubClassOf 'lymphoma'
-+ 'lung lymphoma' SubClassOf 'primary organ-specific lymphoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0011377
-Label(s): long QT syndrome 3 
-- 'long QT syndrome 3' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 3' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
-
-Class: http://purl.obolibrary.org/obo/MONDO_0024537
-Label(s): Brown-Vialetto-van Laere syndrome 1 
-- 'Brown-Vialetto-van Laere syndrome 1' SubClassOf 'riboflavin transporter deficiency'
-+ 'Brown-Vialetto-van Laere syndrome 1' SubClassOf 'riboflavin transporter deficiency'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0010802
-Label(s): pancreatic hypoplasia-diabetes-congenital heart disease syndrome 
-- 'pancreatic hypoplasia-diabetes-congenital heart disease syndrome' SubClassOf 'hereditary disease'
-- 'pancreatic hypoplasia-diabetes-congenital heart disease syndrome' SubClassOf 'syndromic disease'
-+ 'pancreatic hypoplasia-diabetes-congenital heart disease syndrome' SubClassOf 'GATA6-related congenital heart disease with or without pancreatic hypoplasia or diabetes'
-+ 'pancreatic hypoplasia-diabetes-congenital heart disease syndrome' SubClassOf 'syndromic congenital heart disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0010979
-Label(s): Timothy syndrome 
-+ 'Timothy syndrome' SubClassOf 'syndromic disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0018437
-Label(s): acute myeloid leukemia with NPM1 somatic mutations 
-- 'acute myeloid leukemia with NPM1 somatic mutations' SubClassOf 'acute myeloid leukemia'
-+ 'acute myeloid leukemia with NPM1 somatic mutations' SubClassOf 'acute myeloid leukemia'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0018045
-Label(s): Hoyeraal-Hreidarsson syndrome 
-- 'Hoyeraal-Hreidarsson syndrome' SubClassOf 'dyskeratosis congenita, X-linked'
-- 'Hoyeraal-Hreidarsson syndrome' SubClassOf 'central nervous system malformation'
-+ 'Hoyeraal-Hreidarsson syndrome' SubClassOf 'dyskeratosis congenita, X-linked'
-+ 'Hoyeraal-Hreidarsson syndrome' SubClassOf 'central nervous system malformation'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0010191
-Label(s): von Willebrand disease 3 
-- 'von Willebrand disease 3' SubClassOf 'hereditary von Willebrand disease'
-+ 'von Willebrand disease 3' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060299
-
-Class: http://purl.obolibrary.org/obo/MONDO_0003423
-Label(s): middle ear adenoma 
-- 'middle ear adenoma' SubClassOf 'adenoma'
-- 'middle ear adenoma' SubClassOf 'benign epithelial neoplasm'
-- 'middle ear adenoma' EquivalentTo 'adenoma' and ('disease has location' some 'middle ear')
-- 'middle ear adenoma' SubClassOf 'benign neoplasm of middle ear'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0015758
-Label(s): primary cutaneous T-cell lymphoma 
-- 'primary cutaneous T-cell lymphoma' SubClassOf 'T-cell non-Hodgkin lymphoma'
-- 'primary cutaneous T-cell lymphoma' SubClassOf 'primary cutaneous lymphoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0015795
-Label(s): undifferentiated embryonal sarcoma of the liver 
-- 'undifferentiated embryonal sarcoma of the liver' SubClassOf 'liver and intrahepatic bile duct neoplasm'
-+ 'undifferentiated embryonal sarcoma of the liver' SubClassOf 'liver sarcoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0850349
-Label(s): astroblastoma, MN1-altered 
-- 'astroblastoma, MN1-altered' SubClassOf 'astroblastoma'
-+ 'astroblastoma, MN1-altered' SubClassOf 'astroblastoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0850157
-Label(s): B-lymphoblastic leukemia/lymphoma with ETV6-RUNX1 
-+ 'B-lymphoblastic leukemia/lymphoma with ETV6-RUNX1' SubClassOf 'B-lymphoblastic leukemia/lymphoma with recurrent genetic abnormality'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0013279
-Label(s): long QT syndrome 13 
-- 'long QT syndrome 13' SubClassOf 'familial long QT syndrome'
-+ 'long QT syndrome 13' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060291
-
-Class: http://purl.obolibrary.org/obo/MONDO_0024465
-Label(s): surfactant metabolism dysfunction, pulmonary, 2 
-+ 'surfactant metabolism dysfunction, pulmonary, 2' SubClassOf 'autosomal dominant disease'
-+ 'surfactant metabolism dysfunction, pulmonary, 2' SubClassOf 'inherited interstitial lung disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0044923
-Label(s): acute myeloid leukemia with mutated NPM1 
-- 'acute myeloid leukemia with mutated NPM1' SubClassOf 'acute myeloid leukemia'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0017896
-Label(s): familial nonmedullary thyroid carcinoma 
-- 'familial nonmedullary thyroid carcinoma' SubClassOf 'thyroid gland carcinoma'
-+ 'familial nonmedullary thyroid carcinoma' SubClassOf 'differentiated thyroid carcinoma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0017778
-Label(s): lamellar ichthyosis 
-- 'lamellar ichthyosis' SubClassOf 'hereditary skin disorder'
-- 'lamellar ichthyosis' SubClassOf 'eye disorder'
-+ 'lamellar ichthyosis' SubClassOf 'inherited ichthyosis'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0002814
-Label(s): adrenal carcinoma 
-- 'adrenal carcinoma' SubClassOf 'adrenal gland cancer'
-- 'adrenal carcinoma' SubClassOf 'retroperitoneum carcinoma'
-- 'adrenal carcinoma' EquivalentTo 'carcinoma' and ('disease has location' some 'adrenal gland')
-
-Class: http://purl.obolibrary.org/obo/MONDO_0002675
-Label(s): neurofibrosarcoma 
-- 'neurofibrosarcoma' SubClassOf 'neurofibroma'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0002441
-Label(s): Jervell and Lange-Nielsen syndrome 
-+ 'Jervell and Lange-Nielsen syndrome' SubClassOf 'syndromic disease'
-
-Class: http://www.ebi.ac.uk/efo/EFO_1001500
-Label(s): intellectual disability with language impairment 
-- 'intellectual disability with language impairment' SubClassOf 'specific language impairment 5'
-+ 'intellectual disability with language impairment' SubClassOf 'language disorder'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0975829
-Label(s): anemia, congenital dyserythropoietic, type IVb 
-+ 'anemia, congenital dyserythropoietic, type IVb' SubClassOf 'autosomal recessive disease'
-
-Class: http://purl.obolibrary.org/obo/MONDO_0700382
-Label(s): HMBS-related hepatic porphyria 
-- 'HMBS-related hepatic porphyria' SubClassOf 'hepatic porphyria'
-- 'HMBS-related hepatic porphyria' SubClassOf 'inherited porphyria'
-+ 'HMBS-related hepatic porphyria' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700519
-+ 'HMBS-related hepatic porphyria' SubClassOf http://purl.obolibrary.org/obo/MONDO_0700517
-
-Class: http://www.orpha.net/ORDO/Orphanet_79277
-Label(s): Congenital erythropoietic porphyria 
-- 'Congenital erythropoietic porphyria' SubClassOf 'Metabolic disease with skin involvement'
-- 'Congenital erythropoietic porphyria' SubClassOf 'Disorder of porphyrin and haem metabolism'
-- 'Congenital erythropoietic porphyria' SubClassOf 'Genetic photodermatosis'
-- 'Congenital erythropoietic porphyria' SubClassOf 'Rare constitutional hemolytic anemia due to an enzyme disorder'
-- 'Congenital erythropoietic porphyria' SubClassOf 'Rare genetic renal disease'
-+ 'Congenital erythropoietic porphyria' SubClassOf http://www.w3.org/2002/07/owl#Thing
+- 'olfactory neuroblastoma' SubClassOf 'central nervous system Ewing sarcoma/peripheral primitive neuroectodermal tumor'
+- 'olfactory neuroblastoma' SubClassOf 'extracranial neuroblastoma'
+- 'olfactory neuroblastoma' SubClassOf 'intracranial primitive neuroectodermal tumor'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0037938
+Label(s): inborn disorder of aspartate family metabolism 
+- 'inborn disorder of aspartate family metabolism' SubClassOf 'inborn errors of metabolism'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0012105
+Label(s): granulomatosis with polyangiitis 
+- 'granulomatosis with polyangiitis' SubClassOf 'immune system disorder'
+- 'granulomatosis with polyangiitis' SubClassOf 'glomerulonephritis'
++ 'granulomatosis with polyangiitis' SubClassOf 'autoimmune glomerulonephritis'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016859
+Label(s): blepharophimosis-epicanthus inversus-ptosis due to copy number variations 
+- 'blepharophimosis-epicanthus inversus-ptosis due to copy number variations' SubClassOf 'blepharophimosis, ptosis, and epicanthus inversus syndrome'
++ 'blepharophimosis-epicanthus inversus-ptosis due to copy number variations' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016858
+Label(s): blepharophimosis-epicanthus inversus-ptosis due to a point mutation syndrome 
+- 'blepharophimosis-epicanthus inversus-ptosis due to a point mutation syndrome' SubClassOf 'blepharophimosis, ptosis, and epicanthus inversus syndrome'
++ 'blepharophimosis-epicanthus inversus-ptosis due to a point mutation syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016857
+Label(s): blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome 
+- 'blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome' SubClassOf 'partial deletion of the long arm of chromosome 3'
+- 'blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome' SubClassOf 'blepharophimosis, ptosis, and epicanthus inversus syndrome'
++ 'blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016821
+Label(s): shoulder and girdle defects-familial intellectual disability syndrome 
+- 'shoulder and girdle defects-familial intellectual disability syndrome' SubClassOf 'syndromic disease'
++ 'shoulder and girdle defects-familial intellectual disability syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016697
+Label(s): low grade ependymoma 
+- 'low grade ependymoma' SubClassOf 'ependymoma'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016583
+Label(s): familial intestinal malrotation-facial anomalies syndrome 
+- 'familial intestinal malrotation-facial anomalies syndrome' SubClassOf 'disorder of development or morphogenesis'
+- 'familial intestinal malrotation-facial anomalies syndrome' SubClassOf 'volvulus of midgut'
+- 'familial intestinal malrotation-facial anomalies syndrome' SubClassOf 'syndromic disease'
++ 'familial intestinal malrotation-facial anomalies syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016537
+Label(s): lymphoproliferative syndrome 
+- 'lymphoproliferative syndrome' SubClassOf 'inborn error of immunity'
+- 'lymphoproliferative syndrome' SubClassOf 'hereditary disease'
++ 'lymphoproliferative syndrome' SubClassOf 'immunoproliferative disorder'
++ 'lymphoproliferative syndrome' SubClassOf 'lymphatic system disorder'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016420
+Label(s): familial flecked retinopathy 
+- 'familial flecked retinopathy' SubClassOf 'hereditary macular dystrophy'
++ 'familial flecked retinopathy' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017504
+Label(s): apodia, unilateral 
+- 'apodia, unilateral' SubClassOf 'apodia'
++ 'apodia, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0042973
+Label(s): familial osteosclerosis 
+- 'familial osteosclerosis' SubClassOf 'osteosclerosis'
+- 'familial osteosclerosis' SubClassOf 'hereditary disease'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016271
+Label(s): adenoid cystic carcinoma of the corpus uteri 
+- 'adenoid cystic carcinoma of the corpus uteri' SubClassOf 'adenoid cystic carcinoma'
+- 'adenoid cystic carcinoma of the corpus uteri' SubClassOf 'uterine carcinoma'
+- 'adenoid cystic carcinoma of the corpus uteri' SubClassOf 'uterine corpus cancer'
+- 'adenoid cystic carcinoma of the corpus uteri' EquivalentTo 'adenoid cystic carcinoma' and ('disease has location' some 'body of uterus')
+
+Class: http://purl.obolibrary.org/obo/HP_0003542
+Label(s): Increased circulating pyruvate concentration 
+- 'Increased circulating pyruvate concentration' SubClassOf 'Abnormal circulating carboxylic acid concentration'
++ 'Increased circulating pyruvate concentration' SubClassOf 'Abnormality of metabolism/homeostasis'
+
+Class: http://purl.obolibrary.org/obo/HP_0003234
+Label(s): Decreased circulating carnitine concentration 
+- 'Decreased circulating carnitine concentration' SubClassOf 'Abnormal circulating carboxylic acid concentration'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0032800
+Label(s): robinow syndrome, autosomal recessive 2 
+- 'robinow syndrome, autosomal recessive 2' SubClassOf 'Robinow syndrome'
++ 'robinow syndrome, autosomal recessive 2' SubClassOf 'autosomal recessive Robinow syndrome'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0032703
+Label(s): short stature, amelogenesis imperfecta, and skeletal dysplasia with scoliosis 
+- 'short stature, amelogenesis imperfecta, and skeletal dysplasia with scoliosis' SubClassOf 'skeletal system disorder'
+- 'short stature, amelogenesis imperfecta, and skeletal dysplasia with scoliosis' SubClassOf 'hereditary disease'
++ 'short stature, amelogenesis imperfecta, and skeletal dysplasia with scoliosis' SubClassOf 'bone disorder'
++ 'short stature, amelogenesis imperfecta, and skeletal dysplasia with scoliosis' SubClassOf 'congenital disorder of glycosylation'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017479
+Label(s): amelia of upper limb, bilateral 
+- 'amelia of upper limb, bilateral' SubClassOf 'amelia of upper limb'
++ 'amelia of upper limb, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017488
+Label(s): ulnar hemimelia, bilateral 
+- 'ulnar hemimelia, bilateral' SubClassOf 'ulnar hemimelia'
++ 'ulnar hemimelia, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017489
+Label(s): ulnar hemimelia, unilateral 
+- 'ulnar hemimelia, unilateral' SubClassOf 'ulnar hemimelia'
++ 'ulnar hemimelia, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017521
+Label(s): hyperphalangy, unilateral 
+- 'hyperphalangy, unilateral' SubClassOf 'hyperphalangy'
++ 'hyperphalangy, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017522
+Label(s): hyperphalangy, bilateral 
+- 'hyperphalangy, bilateral' SubClassOf 'hyperphalangy'
++ 'hyperphalangy, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017526
+Label(s): polydactyly of a triphalangeal thumb, bilateral 
+- 'polydactyly of a triphalangeal thumb, bilateral' SubClassOf 'polydactyly of a triphalangeal thumb'
++ 'polydactyly of a triphalangeal thumb, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017530
+Label(s): polysyndactyly, bilateral 
+- 'polysyndactyly, bilateral' SubClassOf 'polysyndactyly 4'
++ 'polysyndactyly, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017532
+Label(s): postaxial polydactyly type A, bilateral 
+- 'postaxial polydactyly type A, bilateral' SubClassOf 'postaxial polydactyly type A'
++ 'postaxial polydactyly type A, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017534
+Label(s): postaxial polydactyly type B, bilateral 
+- 'postaxial polydactyly type B, bilateral' SubClassOf 'postaxial polydactyly type B'
++ 'postaxial polydactyly type B, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017550
+Label(s): humero-radial synostosis, unilateral 
+- 'humero-radial synostosis, unilateral' SubClassOf 'humeroradial synostosis'
++ 'humero-radial synostosis, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017613
+Label(s): intellectual disability-hypotonia-skin hyperpigmentation syndrome 
+- 'intellectual disability-hypotonia-skin hyperpigmentation syndrome' SubClassOf 'syndromic disease'
++ 'intellectual disability-hypotonia-skin hyperpigmentation syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0011781
+Label(s): spinocerebellar ataxia type 17 
+- 'spinocerebellar ataxia type 17' SubClassOf 'cerebelloparenchymal disorder'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0011157
+Label(s): Gomez-Lopez-Hernandez syndrome 
+- 'Gomez-Lopez-Hernandez syndrome' SubClassOf 'central nervous system malformation'
++ 'Gomez-Lopez-Hernandez syndrome' SubClassOf 'central nervous system malformation'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017979
+Label(s): autoimmune lymphoproliferative syndrome 
+- 'autoimmune lymphoproliferative syndrome' SubClassOf 'neoplastic syndrome'
+- 'autoimmune lymphoproliferative syndrome' EquivalentTo 'lymphoproliferative syndrome' and ('disease arises from feature' some 'Autoimmunity')
+- 'autoimmune lymphoproliferative syndrome' SubClassOf 'autoimmune disease'
+- 'autoimmune lymphoproliferative syndrome' SubClassOf 'lymphoproliferative syndrome'
++ 'autoimmune lymphoproliferative syndrome' SubClassOf 'hereditary disease'
++ 'autoimmune lymphoproliferative syndrome' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060330
++ 'autoimmune lymphoproliferative syndrome' SubClassOf 'inborn error of immunity'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005598
+Label(s): dopaminergic neuroblastoma 
+- 'dopaminergic neuroblastoma' SubClassOf 'neuroblastoma'
++ 'dopaminergic neuroblastoma' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005597
+Label(s): cystic renal cell carcinoma 
+- 'cystic renal cell carcinoma' SubClassOf 'renal cell carcinoma'
++ 'cystic renal cell carcinoma' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005585
+Label(s): chemotherapy-induced hypertension 
+- 'chemotherapy-induced hypertension' SubClassOf 'hypertensive disorder'
++ 'chemotherapy-induced hypertension' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://www.ebi.ac.uk/efo/EFO_0006455
+Label(s): MN9D 
+- 'MN9D' SubClassOf 'bearer_of' some 'dopaminergic neuroblastoma'
++ 'MN9D' SubClassOf 'bearer_of' some 'neuroblastoma'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005490
+Label(s): large artery stroke 
+- 'large artery stroke' SubClassOf 'stroke disorder'
++ 'large artery stroke' SubClassOf 'ischemic stroke'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005471
+Label(s): neurally mediated hypotension 
+- 'neurally mediated hypotension' SubClassOf 'hypotensive disorder'
++ 'neurally mediated hypotension' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005470
+Label(s): postprandial hypotension 
+- 'postprandial hypotension' SubClassOf 'hypotensive disorder'
++ 'postprandial hypotension' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005257
+Label(s): advanced heart failure 
+- 'advanced heart failure' SubClassOf 'symptomatic heart failure'
++ 'advanced heart failure' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005254
+Label(s): symptomatic heart failure 
+- 'symptomatic heart failure' SubClassOf 'heart failure'
++ 'symptomatic heart failure' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017525
+Label(s): polydactyly of a triphalangeal thumb, unilateral 
+- 'polydactyly of a triphalangeal thumb, unilateral' SubClassOf 'polydactyly of a triphalangeal thumb'
++ 'polydactyly of a triphalangeal thumb, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0007473
+Label(s): Duane retraction syndrome 
+- 'Duane retraction syndrome' SubClassOf 'nuclear oculomotor paralysis'
++ 'Duane retraction syndrome' SubClassOf 'ocular motility disease'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0002722
+Label(s): olfactory nerve neoplasm 
+- 'olfactory nerve neoplasm' SubClassOf 'brain neoplasm'
+
+Class: http://www.ebi.ac.uk/efo/EFO_0022841
+Label(s): Illumina NovaSeq X Plus 
+- 'Illumina NovaSeq X Plus' SubClassOf 'high throughput sequencer'
++ 'Illumina NovaSeq X Plus' SubClassOf http://www.ebi.ac.uk/efo/EFO_0920172
+
+Class: http://www.ebi.ac.uk/efo/EFO_0022840
+Label(s): Illumina NovaSeq X 
+- 'Illumina NovaSeq X' SubClassOf 'high throughput sequencer'
++ 'Illumina NovaSeq X' SubClassOf http://www.ebi.ac.uk/efo/EFO_0920172
+
+Class: http://purl.obolibrary.org/obo/MONDO_0000944
+Label(s): cerebral artery occlusion 
+- 'cerebral artery occlusion' SubClassOf 'cerebral artery stenosis'
+- 'cerebral artery occlusion' SubClassOf 'disease has location' some 'cerebral artery'
+- 'cerebral artery occlusion' EquivalentTo 'vascular occlusion disorder' and ('disease has location' some 'cerebral artery')
+- 'cerebral artery occlusion' SubClassOf 'arterial occlusion'
++ 'cerebral artery occlusion' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0957593
+Label(s): spermatogenic failure 86 
++ 'spermatogenic failure 86' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060328
+
+Class: http://purl.obolibrary.org/obo/MONDO_0015564
+Label(s): Castleman disease 
++ 'Castleman disease' SubClassOf 'hematologic disorder'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0015465
+Label(s): craniometaphyseal dysplasia 
+- 'craniometaphyseal dysplasia' SubClassOf 'familial osteosclerosis'
++ 'craniometaphyseal dysplasia' SubClassOf 'osteosclerosis'
++ 'craniometaphyseal dysplasia' SubClassOf 'hereditary disease'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0957229
+Label(s): hatipoglu immunodeficiency syndrome 
++ 'hatipoglu immunodeficiency syndrome' SubClassOf 'autosomal recessive disease'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017517
+Label(s): brachydactyly of toes, unilateral 
+- 'brachydactyly of toes, unilateral' SubClassOf 'non-syndromic brachydactyly of toes'
++ 'brachydactyly of toes, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0015256
+Label(s): blepharoptosis-cleft palate-ectrodactyly-dental anomalies syndrome 
+- 'blepharoptosis-cleft palate-ectrodactyly-dental anomalies syndrome' SubClassOf 'disorder of development or morphogenesis'
++ 'blepharoptosis-cleft palate-ectrodactyly-dental anomalies syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0000351
+Label(s): disorder of methionine catabolism 
+- 'disorder of methionine catabolism' SubClassOf 'inborn disorder of aspartate family metabolism'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0021017
+Label(s): synaptopathy 
+- 'synaptopathy' EquivalentTo 'disease' and ('disease has basis in dysfunction of' some 'synapse')
+- 'synaptopathy' SubClassOf 'disease has basis in dysfunction of' some 'synapse'
+- 'synaptopathy' SubClassOf 'nervous system disorder'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0009236
+Label(s): Kandori fleck retina 
+- 'Kandori fleck retina' SubClassOf 'familial flecked retinopathy'
++ 'Kandori fleck retina' SubClassOf 'inherited retinal dystrophy'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0015083
+Label(s): nuclear oculomotor paralysis 
+- 'nuclear oculomotor paralysis' SubClassOf 'oculomotor nerve paralysis'
++ 'nuclear oculomotor paralysis' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0000114
+Label(s): cerebelloparenchymal disorder 
+- 'cerebelloparenchymal disorder' SubClassOf 'hereditary disease'
+
+Class: http://purl.obolibrary.org/obo/CL_0002608
+Label(s): hippocampal neuron 
+- 'hippocampal neuron' SubClassOf 'neuron'
++ 'hippocampal neuron' SubClassOf 'interneuron'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0000014
+Label(s): colorblindness, partial 
+- 'colorblindness, partial' SubClassOf 'color vision disorder'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0002900
+Label(s): cerebral neuroblastoma 
+- 'cerebral neuroblastoma' SubClassOf 'neuroblastoma'
+- 'cerebral neuroblastoma' EquivalentTo 'neuroblastoma' and ('disease has location' some 'telencephalon')
+- 'cerebral neuroblastoma' SubClassOf 'intracranial primitive neuroectodermal tumor'
++ 'cerebral neuroblastoma' SubClassOf 'intracranial primitive neuroectodermal tumor'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005179
+Label(s): ovarian adenoma benign 
+- 'ovarian adenoma benign' SubClassOf 'ovarian benign neoplasm'
+- 'ovarian adenoma benign' SubClassOf 'benign epithelial neoplasm'
+- 'ovarian adenoma benign' SubClassOf 'adenoma'
+- 'ovarian adenoma benign' SubClassOf 'ovarian epithelial tumor'
++ 'ovarian adenoma benign' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/HP_0002067
+Label(s): Bradykinesia 
++ 'Bradykinesia' SubClassOf 'Abnormality of movement'
+
+Class: http://purl.obolibrary.org/obo/CL_0002394
+Label(s): CD141-positive myeloid dendritic cell on CELLxGENE CellGuide CD141-positive myeloid dendritic cell 
+- 'CD141-positive myeloid dendritic cell on CELLxGENE CellGuide' SubClassOf 'plasmacytoid dendritic cell'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0000379
+Label(s): malignant Sertoli-Leydig cell tumor 
+- 'malignant Sertoli-Leydig cell tumor' SubClassOf 'testicular cancer'
++ 'malignant Sertoli-Leydig cell tumor' SubClassOf 'reproductive system cancer'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019821
+Label(s): aneurysm or dilatation of ascending aorta 
+- 'aneurysm or dilatation of ascending aorta' SubClassOf 'congenital anomaly of the great arteries'
++ 'aneurysm or dilatation of ascending aorta' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0030331
+Label(s): Ritscher-Schinzel syndrome 4 
++ 'Ritscher-Schinzel syndrome 4' SubClassOf 'Mendelian neurodevelopmental disorder'
++ 'Ritscher-Schinzel syndrome 4' SubClassOf 'complex neurodevelopmental disorder'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0004961
+Label(s): stage I endometrioid carcinoma 
+- 'stage I endometrioid carcinoma' SubClassOf 'part of progression of disease' some 'endometrial carcinoma'
+- 'stage I endometrioid carcinoma' SubClassOf 'endometrioid adenocarcinoma'
++ 'stage I endometrioid carcinoma' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019752
+Label(s): pediatric Castleman disease 
+- 'pediatric Castleman disease' SubClassOf 'Castleman disease'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019738
+Label(s): atypical hemolytic-uremic syndrome with H factor anomaly 
+- 'atypical hemolytic-uremic syndrome with H factor anomaly' SubClassOf 'hemolytic uremic syndrome, atypical, susceptibility to, 1'
+- 'atypical hemolytic-uremic syndrome with H factor anomaly' SubClassOf 'atypical hemolytic-uremic syndrome'
++ 'atypical hemolytic-uremic syndrome with H factor anomaly' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019656
+Label(s): sporadic idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial sclerosis 
+- 'sporadic idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial sclerosis' SubClassOf 'sporadic idiopathic steroid-resistant nephrotic syndrome'
++ 'sporadic idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial sclerosis' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019654
+Label(s): familial idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial sclerosis 
+- 'familial idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial sclerosis' SubClassOf 'familial idiopathic steroid-resistant nephrotic syndrome'
++ 'familial idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial sclerosis' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019653
+Label(s): familial idiopathic steroid-resistant nephrotic syndrome with minimal changes 
+- 'familial idiopathic steroid-resistant nephrotic syndrome with minimal changes' SubClassOf 'familial idiopathic steroid-resistant nephrotic syndrome'
++ 'familial idiopathic steroid-resistant nephrotic syndrome with minimal changes' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019652
+Label(s): familial idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial proliferation 
+- 'familial idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial proliferation' SubClassOf 'familial idiopathic steroid-resistant nephrotic syndrome'
++ 'familial idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial proliferation' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0010627
+Label(s): X-linked lymphoproliferative syndrome 
++ 'X-linked lymphoproliferative syndrome' SubClassOf 'inborn error of immunity'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019488
+Label(s): myoclonic epilepsy in non-progressive encephalopathies 
++ 'myoclonic epilepsy in non-progressive encephalopathies' SubClassOf 'neonatal/infantile epilepsy syndrome'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019417
+Label(s): X-linked intellectual disability-precocious puberty-obesity syndrome 
+- 'X-linked intellectual disability-precocious puberty-obesity syndrome' SubClassOf 'X-linked syndromic intellectual disability'
++ 'X-linked intellectual disability-precocious puberty-obesity syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019397
+Label(s): unknown leukodystrophy 
+- 'unknown leukodystrophy' SubClassOf 'leukodystrophy'
++ 'unknown leukodystrophy' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019353
+Label(s): Stargardt disease 
+- 'Stargardt disease' SubClassOf 'familial flecked retinopathy'
++ 'Stargardt disease' SubClassOf 'hereditary macular dystrophy'
+
+Class: http://purl.obolibrary.org/obo/HP_0012424
+Label(s): Chorioretinitis 
++ 'Chorioretinitis' SubClassOf 'Uveitis'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0100068
+Label(s): SLC10A7-congenital disorder of glycosylation 
+- 'SLC10A7-congenital disorder of glycosylation' SubClassOf 'congenital disorder of glycosylation'
+- 'SLC10A7-congenital disorder of glycosylation' SubClassOf 'bone disorder'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0013081
+Label(s): lymphoproliferative syndrome 1 
++ 'lymphoproliferative syndrome 1' SubClassOf 'inborn error of immunity'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017515
+Label(s): brachydactyly of fingers, unilateral 
+- 'brachydactyly of fingers, unilateral' SubClassOf 'non-syndromic brachydactyly of fingers'
++ 'brachydactyly of fingers, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_1060284
+Label(s): exfoliation glaucoma 
+- 'exfoliation glaucoma' SubClassOf 'secondary glaucoma'
++ 'exfoliation glaucoma' SubClassOf 'secondary glaucoma'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0008945
+Label(s): myoclonic cerebellar dyssynergia 
+- 'myoclonic cerebellar dyssynergia' SubClassOf 'cerebelloparenchymal disorder'
++ 'myoclonic cerebellar dyssynergia' SubClassOf 'cerebellar degeneration'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020688
+Label(s): spinal cord ischemia 
+- 'spinal cord ischemia' SubClassOf 'stroke disorder'
++ 'spinal cord ischemia' SubClassOf 'neurovascular disorder'
++ 'spinal cord ischemia' SubClassOf 'ischemic disease'
++ 'spinal cord ischemia' SubClassOf http://purl.obolibrary.org/obo/MONDO_0002552
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020651
+Label(s): mixed germ cell tumor of vulva 
+- 'mixed germ cell tumor of vulva' SubClassOf 'germ cell tumor of the vulva'
+- 'mixed germ cell tumor of vulva' EquivalentTo 'mixed germ cell tumor' and ('disease has location' some 'mammalian vulva')
+- 'mixed germ cell tumor of vulva' SubClassOf 'mixed germ cell tumor'
+- 'mixed germ cell tumor of vulva' SubClassOf 'vulva cancer'
+
+Class: http://purl.obolibrary.org/obo/MONDO_1060194
+Label(s): FAS-related autoimmune lymphoproliferative immune disorder 
++ 'FAS-related autoimmune lymphoproliferative immune disorder' SubClassOf 'autoimmune lymphoproliferative syndrome type 1'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0014768
+Label(s): cerebral arteriopathy, autosomal dominant, with subcortical infarcts and leukoencephalopathy, type 2 
++ 'cerebral arteriopathy, autosomal dominant, with subcortical infarcts and leukoencephalopathy, type 2' SubClassOf 'hereditary neurological disease'
++ 'cerebral arteriopathy, autosomal dominant, with subcortical infarcts and leukoencephalopathy, type 2' SubClassOf 'cerebrovascular disorder'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0007471
+Label(s): Doyne honeycomb retinal dystrophy 
+- 'Doyne honeycomb retinal dystrophy' SubClassOf 'familial flecked retinopathy'
++ 'Doyne honeycomb retinal dystrophy' SubClassOf 'hereditary macular dystrophy'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0008865
+Label(s): Bietti crystalline corneoretinal dystrophy 
+- 'Bietti crystalline corneoretinal dystrophy' SubClassOf 'familial flecked retinopathy'
++ 'Bietti crystalline corneoretinal dystrophy' SubClassOf 'inherited retinal dystrophy'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020353
+Label(s): von Hippel anomaly 
+- 'von Hippel anomaly' SubClassOf 'Peters anomaly'
++ 'von Hippel anomaly' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0014493
+Label(s): autoimmune lymphoproliferative syndrome due to CTLA4 haploinsufficiency 
+- 'autoimmune lymphoproliferative syndrome due to CTLA4 haploinsufficiency' SubClassOf 'autoimmune lymphoproliferative syndrome'
++ 'autoimmune lymphoproliferative syndrome due to CTLA4 haploinsufficiency' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060330
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020252
+Label(s): essential strabismus 
+- 'essential strabismus' SubClassOf 'eye disorder'
++ 'essential strabismus' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0007626
+Label(s): familial congenital palsy of trochlear nerve 
+- 'familial congenital palsy of trochlear nerve' SubClassOf 'nuclear oculomotor paralysis'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0007667
+Label(s): subependymoma 
+- 'subependymoma' SubClassOf 'low grade ependymoma'
++ 'subependymoma' SubClassOf 'ependymal tumor'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020183
+Label(s): neurogenic palpebral tumor 
+- 'neurogenic palpebral tumor' SubClassOf 'eyelid neoplasm'
++ 'neurogenic palpebral tumor' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020179
+Label(s): palpebral nevus 
+- 'palpebral nevus' SubClassOf 'benign tumor of palpebral epidermis'
++ 'palpebral nevus' SubClassOf 'benign eyelid neoplasm'
++ 'palpebral nevus' SubClassOf 'palpebral epidermal tumor'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020173
+Label(s): benign tumor of palpebral epidermis 
+- 'benign tumor of palpebral epidermis' SubClassOf 'palpebral epidermal tumor'
+- 'benign tumor of palpebral epidermis' EquivalentTo 'benign neoplasm' and ('disease has location' some 'skin of eyelid')
+- 'benign tumor of palpebral epidermis' SubClassOf 'benign eyelid neoplasm'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020124
+Label(s): neuromuscular junction disease 
+- 'neuromuscular junction disease' SubClassOf 'synaptopathy'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0014054
+Label(s): lymphoproliferative syndrome 2 
++ 'lymphoproliferative syndrome 2' SubClassOf 'hereditary disease'
++ 'lymphoproliferative syndrome 2' SubClassOf 'inborn error of immunity'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0008006
+Label(s): Moebius syndrome 
+- 'Moebius syndrome' SubClassOf 'nuclear oculomotor paralysis'
++ 'Moebius syndrome' SubClassOf 'ocular motility disease'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0018983
+Label(s): Tolosa-Hunt syndrome 
+- 'Tolosa-Hunt syndrome' SubClassOf 'nuclear oculomotor paralysis'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0010564
+Label(s): red-green color blindness 
+- 'red-green color blindness' SubClassOf 'colorblindness, partial'
++ 'red-green color blindness' SubClassOf 'color vision disorder'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0018832
+Label(s): HTRA1-related autosomal dominant cerebral small vessel disease 
+- 'HTRA1-related autosomal dominant cerebral small vessel disease' SubClassOf 'cerebrovascular disorder'
++ 'HTRA1-related autosomal dominant cerebral small vessel disease' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019655
+Label(s): sporadic idiopathic steroid-resistant nephrotic syndrome with focal segmental hyalinosis 
+- 'sporadic idiopathic steroid-resistant nephrotic syndrome with focal segmental hyalinosis' SubClassOf 'sporadic idiopathic steroid-resistant nephrotic syndrome'
++ 'sporadic idiopathic steroid-resistant nephrotic syndrome with focal segmental hyalinosis' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0018702
+Label(s): Castleman-Kojima disease 
+- 'Castleman-Kojima disease' SubClassOf 'autoimmune lymphoproliferative syndrome'
++ 'Castleman-Kojima disease' SubClassOf 'autoimmune disease'
+
+Class: http://purl.obolibrary.org/obo/CL_0000598
+Label(s): pyramidal neuron pyramidal neuron on CELLxGENE CellGuide 
+- 'pyramidal neuron on CELLxGENE CellGuide' SubClassOf 'neuron'
++ 'pyramidal neuron on CELLxGENE CellGuide' SubClassOf 'interneuron'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019770
+Label(s): X-linked dominant intellectual disability-epilepsy syndrome 
+- 'X-linked dominant intellectual disability-epilepsy syndrome' SubClassOf 'X-linked intellectual disability-epilepsy syndrome'
++ 'X-linked dominant intellectual disability-epilepsy syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0004962
+Label(s): stage II endometrioid carcinoma 
+- 'stage II endometrioid carcinoma' SubClassOf 'part of progression of disease' some 'endometrial carcinoma'
+- 'stage II endometrioid carcinoma' SubClassOf 'endometrioid adenocarcinoma'
++ 'stage II endometrioid carcinoma' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0004967
+Label(s): acute lymphoblastic leukemia 
+- 'acute lymphoblastic leukemia' SubClassOf 'neoplasm of immature B and T cells'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019986
+Label(s): sporadic idiopathic steroid-resistant nephrotic syndrome with collapsing glomerulopathy 
+- 'sporadic idiopathic steroid-resistant nephrotic syndrome with collapsing glomerulopathy' SubClassOf 'sporadic idiopathic steroid-resistant nephrotic syndrome'
++ 'sporadic idiopathic steroid-resistant nephrotic syndrome with collapsing glomerulopathy' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://www.ebi.ac.uk/efo/EFO_0006422
+Label(s): HCC1011 
+- 'HCC1011' SubClassOf 'bearer_of' some 'cystic renal cell carcinoma'
++ 'HCC1011' SubClassOf 'bearer_of' some 'renal cell carcinoma'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0000224
+Label(s): acquired carbohydrate metabolism disease 
+- 'acquired carbohydrate metabolism disease' SubClassOf 'acquired metabolic disease'
+- 'acquired carbohydrate metabolism disease' SubClassOf 'carbohydrate metabolism disease'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0015257
+Label(s): sino-auricular heart block 
+- 'sino-auricular heart block' SubClassOf 'cardiac rhythm disease'
++ 'sino-auricular heart block' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0015468
+Label(s): craniosynostosis-cataract syndrome 
+- 'craniosynostosis-cataract syndrome' SubClassOf 'syndromic craniosynostosis'
++ 'craniosynostosis-cataract syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0015492
+Label(s): anti-neutrophil cytoplasmic antibody-associated vasculitis 
++ 'anti-neutrophil cytoplasmic antibody-associated vasculitis' SubClassOf 'autoimmune vasculitis'
+
+Class: http://purl.obolibrary.org/obo/MONDO_1060238
+Label(s): GP1BA-related Bernard-Soulier syndrome 
+- 'GP1BA-related Bernard-Soulier syndrome' SubClassOf 'platelet-type von Willebrand disease'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0015643
+Label(s): photosensitive epilepsy 
+- 'photosensitive epilepsy' SubClassOf 'inherited reflex epilepsy'
++ 'photosensitive epilepsy' SubClassOf 'hereditary neurological disease'
++ 'photosensitive epilepsy' SubClassOf 'reflex epilepsy'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0007639
+Label(s): fundus albipunctatus 
+- 'fundus albipunctatus' SubClassOf 'familial flecked retinopathy'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0034054
+Label(s): severe combined immunodeficiency due to CD70 deficiency 
++ 'severe combined immunodeficiency due to CD70 deficiency' SubClassOf 'inborn error of immunity'
+
+Class: http://www.ebi.ac.uk/efo/EFO_0008355
+Label(s): dietary heme iron intake measurement 
+- 'dietary heme iron intake measurement' SubClassOf 'diet measurement'
++ 'dietary heme iron intake measurement' SubClassOf http://www.ebi.ac.uk/efo/EFO_0920175
+
+Class: http://purl.obolibrary.org/obo/HP_0000480
+Label(s): Retinal coloboma 
+- 'Retinal coloboma' SubClassOf 'Abnormal retinal morphology'
++ 'Retinal coloboma' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/HP_0000580
+Label(s): Pigmentary retinopathy 
+- 'Pigmentary retinopathy' SubClassOf 'Abnormal retinal pigmentation'
++ 'Pigmentary retinopathy' SubClassOf 'Abnormal retinal morphology'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005183
+Label(s): ovarian cystadenoma 
+- 'ovarian cystadenoma' SubClassOf 'ovarian adenoma benign'
++ 'ovarian cystadenoma' SubClassOf 'benign epithelial neoplasm'
++ 'ovarian cystadenoma' SubClassOf 'ovarian epithelial tumor'
++ 'ovarian cystadenoma' SubClassOf 'ovarian benign neoplasm'
+
+Class: http://purl.obolibrary.org/obo/CL_0000558
+Label(s): reticulocyte 
++ 'reticulocyte' SubClassOf 'secretory cell'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005255
+Label(s): mild heart failure 
+- 'mild heart failure' SubClassOf 'symptomatic heart failure'
++ 'mild heart failure' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005256
+Label(s): moderate heart failure 
+- 'moderate heart failure' SubClassOf 'symptomatic heart failure'
++ 'moderate heart failure' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005264
+Label(s): transient ischemic attack 
+- 'transient ischemic attack' SubClassOf 'ischemic stroke'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0011158
+Label(s): autoimmune lymphoproliferative syndrome type 1 
+- 'autoimmune lymphoproliferative syndrome type 1' SubClassOf 'autoimmune lymphoproliferative syndrome'
++ 'autoimmune lymphoproliferative syndrome type 1' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060330
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005426
+Label(s): MRI defined brain infarct 
+- 'MRI defined brain infarct' SubClassOf 'brain infarction'
++ 'MRI defined brain infarct' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005430
+Label(s): early onset hypertension 
+- 'early onset hypertension' SubClassOf 'hypertensive disorder'
++ 'early onset hypertension' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005432
+Label(s): alcohol and nicotine codependence 
+- 'alcohol and nicotine codependence' SubClassOf 'drug dependence'
++ 'alcohol and nicotine codependence' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005435
+Label(s): anti-neutrophil antibody associated vasculitis 
+- 'anti-neutrophil antibody associated vasculitis' SubClassOf 'autoimmune disease'
++ 'anti-neutrophil antibody associated vasculitis' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005436
+Label(s): postoperative ventricular dysfunction 
+- 'postoperative ventricular dysfunction' SubClassOf 'cardiac ventricle disorder'
+- 'postoperative ventricular dysfunction' SubClassOf 'coronary artery disorder'
++ 'postoperative ventricular dysfunction' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005438
+Label(s): metastatic malignant neoplasm in the lymph nodes 
++ 'metastatic malignant neoplasm in the lymph nodes' SubClassOf 'metastatic malignant neoplasm'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005465
+Label(s): methamphetamine-induced psychosis 
+- 'methamphetamine-induced psychosis' SubClassOf 'psychotic disorder'
++ 'methamphetamine-induced psychosis' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0022454
+Label(s): angiosarcoma of the scalp 
+- 'angiosarcoma of the scalp' SubClassOf 'angiosarcoma'
+- 'angiosarcoma of the scalp' SubClassOf 'head and neck cancer'
+- 'angiosarcoma of the scalp' SubClassOf 'disease has location' some 'scalp'
+- 'angiosarcoma of the scalp' EquivalentTo 'angiosarcoma' and ('disease has location' some 'scalp')
+
+Class: http://purl.obolibrary.org/obo/CL_0000112
+Label(s): columnar neuron 
+- 'columnar neuron' SubClassOf 'neuron'
++ 'columnar neuron' SubClassOf 'interneuron'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017642
+Label(s): intellectual disability-microcephaly-phalangeal-facial abnormalities syndrome 
+- 'intellectual disability-microcephaly-phalangeal-facial abnormalities syndrome' SubClassOf 'syndromic disease'
++ 'intellectual disability-microcephaly-phalangeal-facial abnormalities syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017616
+Label(s): X-linked intellectual disability, Schutz type 
+- 'X-linked intellectual disability, Schutz type' SubClassOf 'X-linked syndromic intellectual disability'
++ 'X-linked intellectual disability, Schutz type' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0002727
+Label(s): olfactory nerve disorder 
+- 'olfactory nerve disorder' SubClassOf 'brain disorder'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017562
+Label(s): congenital patella dislocation, unilateral 
+- 'congenital patella dislocation, unilateral' SubClassOf 'congenital patella dislocation'
++ 'congenital patella dislocation, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017556
+Label(s): Madelung deformity, unilateral 
+- 'Madelung deformity, unilateral' SubClassOf 'Madelung deformity'
++ 'Madelung deformity, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017551
+Label(s): humero-radial synostosis, bilateral 
+- 'humero-radial synostosis, bilateral' SubClassOf 'humeroradial synostosis'
++ 'humero-radial synostosis, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017548
+Label(s): humero-radio-ulnar synostosis, unilateral 
+- 'humero-radio-ulnar synostosis, unilateral' SubClassOf 'humero-radio-ulnar synostosis'
++ 'humero-radio-ulnar synostosis, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017537
+Label(s): Preaxial polydactyly of toes, unilateral 
+- 'Preaxial polydactyly of toes, unilateral' SubClassOf 'Preaxial polydactyly of toes'
++ 'Preaxial polydactyly of toes, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017535
+Label(s): central polydactyly of fingers, unilateral 
+- 'central polydactyly of fingers, unilateral' SubClassOf 'central polydactyly of fingers'
++ 'central polydactyly of fingers, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017533
+Label(s): postaxial polydactyly type B, unilateral 
+- 'postaxial polydactyly type B, unilateral' SubClassOf 'postaxial polydactyly type B'
++ 'postaxial polydactyly type B, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017531
+Label(s): postaxial polydactyly type A, unilateral 
+- 'postaxial polydactyly type A, unilateral' SubClassOf 'postaxial polydactyly type A'
++ 'postaxial polydactyly type A, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017529
+Label(s): polysyndactyly, unilateral 
+- 'polysyndactyly, unilateral' SubClassOf 'polysyndactyly 4'
++ 'polysyndactyly, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017527
+Label(s): polydactyly of an index finger, unilateral 
+- 'polydactyly of an index finger, unilateral' SubClassOf 'polydactyly of an index finger'
++ 'polydactyly of an index finger, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017524
+Label(s): polydactyly of a biphalangeal thumb, bilateral 
+- 'polydactyly of a biphalangeal thumb, bilateral' SubClassOf 'polydactyly of a biphalangeal thumb'
++ 'polydactyly of a biphalangeal thumb, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017523
+Label(s): polydactyly of a biphalangeal thumb, unilateral 
+- 'polydactyly of a biphalangeal thumb, unilateral' SubClassOf 'polydactyly of a biphalangeal thumb'
++ 'polydactyly of a biphalangeal thumb, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017519
+Label(s): symbrachydactyly of hand and foot, unilateral 
+- 'symbrachydactyly of hand and foot, unilateral' SubClassOf 'symbrachydactyly of hands and feet'
++ 'symbrachydactyly of hand and foot, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017511
+Label(s): split hand, unilateral 
+- 'split hand, unilateral' SubClassOf 'split hand'
++ 'split hand, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017509
+Label(s): adactyly of foot, unilateral 
+- 'adactyly of foot, unilateral' SubClassOf 'adactyly of foot'
++ 'adactyly of foot, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017502
+Label(s): acheiria, unilateral 
+- 'acheiria, unilateral' SubClassOf 'acheiria'
++ 'acheiria, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017500
+Label(s): congenital absence of both lower leg and foot, unilateral 
+- 'congenital absence of both lower leg and foot, unilateral' SubClassOf 'congenital absence of both lower leg and foot'
++ 'congenital absence of both lower leg and foot, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0971172
+Label(s): neurodevelopmental disorder with hypotonia, brain anomalies, distinctive facies, and absent language 
++ 'neurodevelopmental disorder with hypotonia, brain anomalies, distinctive facies, and absent language' SubClassOf 'autosomal dominant disease'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017498
+Label(s): congenital absence of both forearm and hand, unilateral 
+- 'congenital absence of both forearm and hand, unilateral' SubClassOf 'congenital absence of both forearm and hand'
++ 'congenital absence of both forearm and hand, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017496
+Label(s): congenital absence of thigh and lower leg with foot present, unilateral 
+- 'congenital absence of thigh and lower leg with foot present, unilateral' SubClassOf 'congenital absence of thigh and lower leg with foot present'
++ 'congenital absence of thigh and lower leg with foot present, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017493
+Label(s): fibular hemimelia, bilateral 
+- 'fibular hemimelia, bilateral' SubClassOf 'fibular hemimelia'
++ 'fibular hemimelia, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017492
+Label(s): fibular hemimelia, unilateral 
+- 'fibular hemimelia, unilateral' SubClassOf 'fibular hemimelia'
++ 'fibular hemimelia, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017490
+Label(s): tibial hemimelia, unilateral 
+- 'tibial hemimelia, unilateral' SubClassOf 'tibial hemimelia'
++ 'tibial hemimelia, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017487
+Label(s): radial hemimelia, bilateral 
+- 'radial hemimelia, bilateral' SubClassOf 'radial hemimelia'
++ 'radial hemimelia, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017486
+Label(s): radial hemimelia, unilateral 
+- 'radial hemimelia, unilateral' SubClassOf 'radial hemimelia'
++ 'radial hemimelia, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017485
+Label(s): femoral agenesis/hypoplasia, bilateral 
+- 'femoral agenesis/hypoplasia, bilateral' SubClassOf 'femoral agenesis/hypoplasia'
++ 'femoral agenesis/hypoplasia, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017484
+Label(s): femoral agenesis/hypoplasia, unilateral 
+- 'femoral agenesis/hypoplasia, unilateral' SubClassOf 'femoral agenesis/hypoplasia'
++ 'femoral agenesis/hypoplasia, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017483
+Label(s): humeral agenesis/hypoplasia, bilateral 
+- 'humeral agenesis/hypoplasia, bilateral' SubClassOf 'humeral agenesis/hypoplasia'
++ 'humeral agenesis/hypoplasia, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017482
+Label(s): humeral agenesis/hypoplasia, unilateral 
+- 'humeral agenesis/hypoplasia, unilateral' SubClassOf 'humeral agenesis/hypoplasia'
++ 'humeral agenesis/hypoplasia, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017480
+Label(s): amelia of lower limb, unilateral 
+- 'amelia of lower limb, unilateral' SubClassOf 'amelia of lower limb'
++ 'amelia of lower limb, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/HP_0008059
+Label(s): Aplasia/Hypoplasia of the macula 
+- 'Aplasia/Hypoplasia of the macula' SubClassOf 'Abnormal macular morphology'
++ 'Aplasia/Hypoplasia of the macula' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017478
+Label(s): amelia of upper limb, unilateral 
+- 'amelia of upper limb, unilateral' SubClassOf 'amelia of upper limb'
++ 'amelia of upper limb, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017473
+Label(s): patella aplasia/hypoplasia, bilateral 
+- 'patella aplasia/hypoplasia, bilateral' SubClassOf 'patella aplasia/hypoplasia'
++ 'patella aplasia/hypoplasia, bilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017472
+Label(s): patella aplasia/hypoplasia, unilateral 
+- 'patella aplasia/hypoplasia, unilateral' SubClassOf 'patella aplasia/hypoplasia'
++ 'patella aplasia/hypoplasia, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0030989
+Label(s): spermatogenic failure 53 
++ 'spermatogenic failure 53' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060328
+
+Class: http://purl.obolibrary.org/obo/MONDO_0023224
+Label(s): inherited reflex epilepsy 
+- 'inherited reflex epilepsy' SubClassOf 'hereditary neurological disease'
+- 'inherited reflex epilepsy' SubClassOf 'reflex epilepsy'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017351
+Label(s): inborn disorder of lysine and hydroxylysine metabolism 
+- 'inborn disorder of lysine and hydroxylysine metabolism' SubClassOf 'inborn disorder of aspartate family metabolism'
+
+Class: http://www.ebi.ac.uk/efo/EFO_0030030
+Label(s): Quant-seq 
+- 'Quant-seq' SubClassOf 'transcription profiling by high throughput sequencing'
++ 'Quant-seq' SubClassOf http://purl.obolibrary.org/obo/OBI_0002571
+
+Class: http://purl.obolibrary.org/obo/MONDO_0002479
+Label(s): Sertoli-Leydig cell tumor 
+- 'Sertoli-Leydig cell tumor' SubClassOf 'testicular sex cord-stromal neoplasm'
++ 'Sertoli-Leydig cell tumor' SubClassOf 'sex cord-stromal tumor'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017198
+Label(s): osteopetrosis 
+- 'osteopetrosis' SubClassOf 'familial osteosclerosis'
++ 'osteopetrosis' SubClassOf 'osteosclerosis'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017126
+Label(s): oculo-skeletal-renal syndrome 
+- 'oculo-skeletal-renal syndrome' SubClassOf 'syndromic disease'
++ 'oculo-skeletal-renal syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017047
+Label(s): infantile axonal neuropathy 
+- 'infantile axonal neuropathy' SubClassOf 'axonal neuropathy'
+- 'infantile axonal neuropathy' SubClassOf 'hereditary peripheral neuropathy'
++ 'infantile axonal neuropathy' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0859338
+Label(s): spermatogenic failure 78 
++ 'spermatogenic failure 78' SubClassOf http://purl.obolibrary.org/obo/MONDO_1060328
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016827
+Label(s): myopathy-growth delay-intellectual disability-hypospadias syndrome 
+- 'myopathy-growth delay-intellectual disability-hypospadias syndrome' SubClassOf 'syndromic disease'
++ 'myopathy-growth delay-intellectual disability-hypospadias syndrome' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005168
+Label(s): neoplasm of immature B and T cells 
+- 'neoplasm of immature B and T cells' SubClassOf 'lymphoid neoplasm'
++ 'neoplasm of immature B and T cells' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0022770
+Label(s): circumscribed cutaneous aplasia of the vertex 
+- 'circumscribed cutaneous aplasia of the vertex' SubClassOf 'syndromic disease'
++ 'circumscribed cutaneous aplasia of the vertex' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0700306
+Label(s): FASLG-related immunodeficiency 
++ 'FASLG-related immunodeficiency' SubClassOf 'autoimmune lymphoproliferative syndrome type 1'
++ 'FASLG-related immunodeficiency' SubClassOf 'autoimmune lymphoproliferative syndrome'
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017513
+Label(s): split foot, unilateral 
+- 'split foot, unilateral' SubClassOf 'split foot'
++ 'split foot, unilateral' SubClassOf http://www.w3.org/2002/07/owl#Thing
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020477
+Label(s): progeria-associated arthropathy 
+- 'progeria-associated arthropathy' SubClassOf 'rheumatic disorder'
++ 'progeria-associated arthropathy' SubClassOf http://www.w3.org/2002/07/owl#Thing
 
 ----------------------------------
 
@@ -925,81 +1192,505 @@ Label(s): Congenital erythropoietic porphyria
 
 @Classes obsoleted in this version
 
-Class: http://purl.obolibrary.org/obo/MONDO_0002675
-Label(s): neurofibrosarcoma
-Replaced by: http://purl.obolibrary.org/obo/MONDO_0017827
+Class: http://purl.obolibrary.org/obo/HP_0000480
+Label(s): Retinal coloboma
+Replaced by: HP:0000567
 
-Class: http://purl.obolibrary.org/obo/MONDO_0002814
-Label(s): adrenal carcinoma
-Replaced by: http://purl.obolibrary.org/obo/MONDO_0006639
+Class: http://purl.obolibrary.org/obo/HP_0008059
+Label(s): obsolete Aplasia/Hypoplasia of the macula
+Replaced by: HP:0007750
 
-Class: http://purl.obolibrary.org/obo/MONDO_0003423
-Label(s): middle ear adenoma
-Replaced by: http://purl.obolibrary.org/obo/MONDO_0015071
+Class: http://purl.obolibrary.org/obo/MONDO_0000014
+Label(s): colorblindness, partial
+Consider: http://purl.obolibrary.org/obo/MONDO_0001703
 
-Class: http://purl.obolibrary.org/obo/MONDO_0004573
-Label(s): ariboflavinosis
+Class: http://purl.obolibrary.org/obo/MONDO_0000114
+Label(s): cerebelloparenchymal disorder
 Replaced by: none
 
+Class: http://purl.obolibrary.org/obo/MONDO_0000224
+Label(s): acquired carbohydrate metabolism disease
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0000944
+Label(s): obsolete cerebral artery occlusion
+Consider: http://purl.obolibrary.org/obo/MONDO_1060198
+
+Class: http://purl.obolibrary.org/obo/MONDO_0002675
+Label(s): obsolete neurofibrosarcoma
+Replaced by: http://purl.obolibrary.org/obo/MONDO_0017827
+
+Class: http://purl.obolibrary.org/obo/MONDO_0004961
+Label(s): obsolete stage I endometrioid carcinoma
+Consider: http://purl.obolibrary.org/obo/MONDO_0005026
+
+Class: http://purl.obolibrary.org/obo/MONDO_0004962
+Label(s): obsolete stage II endometrioid carcinoma
+Consider: http://purl.obolibrary.org/obo/MONDO_0005026
+
 Class: http://purl.obolibrary.org/obo/MONDO_0005102
-Label(s): undifferentiated (embryonal) sarcoma
+Label(s): obsolete undifferentiated (embryonal) sarcoma
 Replaced by: http://purl.obolibrary.org/obo/MONDO_0015795
 
+Class: http://purl.obolibrary.org/obo/MONDO_0005168
+Label(s): obsolete neoplasm of immature B and T cells
+Consider: http://purl.obolibrary.org/obo/MONDO_0005157
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005179
+Label(s): obsolete ovarian adenoma benign
+Consider: http://purl.obolibrary.org/obo/MONDO_0004972
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005254
+Label(s): obsolete symptomatic heart failure
+Consider: http://purl.obolibrary.org/obo/MONDO_0005252
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005255
+Label(s): obsolete mild heart failure
+Consider: http://purl.obolibrary.org/obo/MONDO_0005252
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005256
+Label(s): obsolete moderate heart failure
+Consider: http://purl.obolibrary.org/obo/MONDO_0005252
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005257
+Label(s): obsolete advanced heart failure
+Consider: http://purl.obolibrary.org/obo/MONDO_0005252
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005426
+Label(s): obsolete MRI defined brain infarct
+Consider: http://purl.obolibrary.org/obo/MONDO_0005394
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005430
+Label(s): obsolete early onset hypertension
+Consider: http://purl.obolibrary.org/obo/MONDO_0005044
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005432
+Label(s): obsolete alcohol and nicotine codependence
+Consider: http://purl.obolibrary.org/obo/MONDO_0005303
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005435
+Label(s): obsolete anti-neutrophil antibody associated vasculitis
+Replaced by: http://purl.obolibrary.org/obo/MONDO_0015492
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005436
+Label(s): obsolete postoperative ventricular dysfunction
+Consider: http://purl.obolibrary.org/obo/MONDO_0005010
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005465
+Label(s): obsolete methamphetamine-induced psychosis
+Consider: http://purl.obolibrary.org/obo/MONDO_0004630
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005470
+Label(s): obsolete postprandial hypotension
+Consider: http://purl.obolibrary.org/obo/MONDO_0005468
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005471
+Label(s): obsolete neurally mediated hypotension
+Consider: http://purl.obolibrary.org/obo/MONDO_0005468
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005585
+Label(s): obsolete chemotherapy-induced hypertension
+Consider: http://purl.obolibrary.org/obo/MONDO_0005044
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005597
+Label(s): obsolete cystic renal cell carcinoma
+Consider: http://purl.obolibrary.org/obo/MONDO_0005086
+
+Class: http://purl.obolibrary.org/obo/MONDO_0005598
+Label(s): obsolete dopaminergic neuroblastoma
+Consider: http://purl.obolibrary.org/obo/MONDO_0005072
+
 Class: http://purl.obolibrary.org/obo/MONDO_0009112
-Label(s): rhizomelic chondrodysplasia punctata type 2
+Label(s): obsolete rhizomelic chondrodysplasia punctata type 2
 Replaced by: http://purl.obolibrary.org/obo/MONDO_0100273
 
-Class: http://purl.obolibrary.org/obo/MONDO_0015694
-Label(s): malignant melanoma of the mucosa
-Replaced by: http://purl.obolibrary.org/obo/MONDO_0000544
+Class: http://purl.obolibrary.org/obo/MONDO_0015083
+Label(s): obsolete nuclear oculomotor paralysis
+Consider: http://purl.obolibrary.org/obo/MONDO_0001309
 
-Class: http://purl.obolibrary.org/obo/MONDO_0015758
-Label(s): primary cutaneous T-cell lymphoma
-Replaced by: http://purl.obolibrary.org/obo/MONDO_0000607
+Class: http://purl.obolibrary.org/obo/MONDO_0015256
+Label(s): obsolete blepharoptosis-cleft palate-ectrodactyly-dental anomalies syndrome
+Consider: http://purl.obolibrary.org/obo/MONDO_0021147
+
+Class: http://purl.obolibrary.org/obo/MONDO_0015257
+Label(s): obsolete sino-auricular heart block
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0015468
+Label(s): obsolete craniosynostosis-cataract syndrome
+Consider: http://purl.obolibrary.org/obo/MONDO_0015338
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016271
+Label(s): adenoid cystic carcinoma of the corpus uteri
+Consider: http://purl.obolibrary.org/obo/MONDO_0006003
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016420
+Label(s): obsolete familial flecked retinopathy
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016583
+Label(s): obsolete familial intestinal malrotation-facial anomalies syndrome
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016697
+Label(s): low grade ependymoma
+Consider: http://purl.obolibrary.org/obo/MONDO_0003266
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016821
+Label(s): obsolete shoulder and girdle defects-familial intellectual disability syndrome
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016827
+Label(s): obsolete myopathy-growth delay-intellectual disability-hypospadias syndrome
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016857
+Label(s): obsolete blepharophimosis-epicanthus inversus-ptosis due to 3q23 rearrangement syndrome
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016858
+Label(s): obsolete blepharophimosis-epicanthus inversus-ptosis due to a point mutation syndrome
+Consider: http://purl.obolibrary.org/obo/MONDO_0007201
+
+Class: http://purl.obolibrary.org/obo/MONDO_0016859
+Label(s): obsolete blepharophimosis-epicanthus inversus-ptosis due to copy number variations
+Consider: http://purl.obolibrary.org/obo/MONDO_0007201
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017047
+Label(s): obsolete infantile axonal neuropathy
+Consider: http://purl.obolibrary.org/obo/MONDO_0020127
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017126
+Label(s): obsolete oculo-skeletal-renal syndrome
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017472
+Label(s): obsolete patella aplasia/hypoplasia, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0008205
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017473
+Label(s): obsolete patella aplasia/hypoplasia, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0008205
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017478
+Label(s): obsolete amelia of upper limb, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017437
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017479
+Label(s): obsolete amelia of upper limb, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017437
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017480
+Label(s): obsolete amelia of lower limb, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017438
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017482
+Label(s): obsolete humeral agenesis/hypoplasia, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017440
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017483
+Label(s): obsolete humeral agenesis/hypoplasia, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017440
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017484
+Label(s): obsolete femoral agenesis/hypoplasia, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0016032
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017485
+Label(s): obsolete femoral agenesis/hypoplasia, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0016032
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017486
+Label(s): obsolete radial hemimelia, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0019671
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017487
+Label(s): obsolete radial hemimelia, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0019671
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017488
+Label(s): obsolete ulnar hemimelia, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0019670
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017489
+Label(s): obsolete ulnar hemimelia, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0019670
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017490
+Label(s): obsolete tibial hemimelia, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0010144
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017492
+Label(s): obsolete fibular hemimelia, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0019672
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017493
+Label(s): obsolete fibular hemimelia, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0019672
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017496
+Label(s): obsolete congenital absence of thigh and lower leg with foot present, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017442
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017498
+Label(s): obsolete congenital absence of both forearm and hand, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017443
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017500
+Label(s): obsolete congenital absence of both lower leg and foot, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017444
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017502
+Label(s): obsolete acheiria, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017445
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017504
+Label(s): obsolete apodia, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017446
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017509
+Label(s): obsolete adactyly of foot, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0018563
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017511
+Label(s): obsolete split hand, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017449
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017513
+Label(s): obsolete split foot, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017450
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017515
+Label(s): obsolete brachydactyly of fingers, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017451
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017517
+Label(s): obsolete brachydactyly of toes, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017452
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017519
+Label(s): obsolete symbrachydactyly of hand and foot, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0015516
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017521
+Label(s): obsolete hyperphalangy, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017455
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017522
+Label(s): obsolete hyperphalangy, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017455
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017523
+Label(s): obsolete polydactyly of a biphalangeal thumb, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0008269
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017524
+Label(s): obsolete polydactyly of a biphalangeal thumb, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0008269
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017525
+Label(s): obsolete polydactyly of a triphalangeal thumb, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0008270
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017526
+Label(s): obsolete polydactyly of a triphalangeal thumb, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0008270
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017527
+Label(s): obsolete polydactyly of an index finger, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0008271
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017529
+Label(s): obsolete polysyndactyly, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0008272
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017530
+Label(s): obsolete polysyndactyly, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0008272
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017531
+Label(s): obsolete postaxial polydactyly type A, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0019673
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017532
+Label(s): obsolete postaxial polydactyly type A, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0019673
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017533
+Label(s): obsolete postaxial polydactyly type B, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0019674
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017534
+Label(s): obsolete postaxial polydactyly type B, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0019674
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017535
+Label(s): obsolete central polydactyly of fingers, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017456
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017537
+Label(s): obsolete Preaxial polydactyly of toes, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017457
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017548
+Label(s): obsolete humero-radio-ulnar synostosis, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017983
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017550
+Label(s): obsolete humero-radial synostosis, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0007737
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017551
+Label(s): obsolete humero-radial synostosis, bilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0007737
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017556
+Label(s): obsolete Madelung deformity, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0018154
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017562
+Label(s): obsolete congenital patella dislocation, unilateral
+Consider: http://purl.obolibrary.org/obo/MONDO_0017471
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017613
+Label(s): obsolete intellectual disability-hypotonia-skin hyperpigmentation syndrome
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017616
+Label(s): obsolete X-linked intellectual disability, Schutz type
+Consider: http://purl.obolibrary.org/obo/MONDO_0100284
+
+Class: http://purl.obolibrary.org/obo/MONDO_0017642
+Label(s): obsolete intellectual disability-microcephaly-phalangeal-facial abnormalities syndrome
+Replaced by: none
 
 Class: http://purl.obolibrary.org/obo/MONDO_0017895
-Label(s): familial papillary or follicular thyroid carcinoma
+Label(s): obsolete familial papillary or follicular thyroid carcinoma
 Replaced by: http://purl.obolibrary.org/obo/MONDO_0017896
 
-Class: http://purl.obolibrary.org/obo/MONDO_0020561
-Label(s): myxoid/round cell liposarcoma
-Replaced by: http://purl.obolibrary.org/obo/MONDO_0013280
+Class: http://purl.obolibrary.org/obo/MONDO_0018832
+Label(s): obsolete HTRA1-related autosomal dominant cerebral small vessel disease
+Replaced by: http://purl.obolibrary.org/obo/MONDO_0014768
 
-Class: http://purl.obolibrary.org/obo/MONDO_0021638
-Label(s): low grade astrocytic tumor
-Replaced by: http://purl.obolibrary.org/obo/MONDO_0016685
+Class: http://purl.obolibrary.org/obo/MONDO_0019397
+Label(s): obsolete unknown leukodystrophy
+Consider: http://purl.obolibrary.org/obo/MONDO_0019046
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019417
+Label(s): obsolete X-linked intellectual disability-precocious puberty-obesity syndrome
+Consider: http://purl.obolibrary.org/obo/MONDO_0020119
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019652
+Label(s): obsolete familial idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial proliferation
+Consider: http://purl.obolibrary.org/obo/MONDO_0019006
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019653
+Label(s): obsolete familial idiopathic steroid-resistant nephrotic syndrome with minimal changes
+Consider: http://purl.obolibrary.org/obo/MONDO_0019006
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019654
+Label(s): obsolete familial idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial sclerosis
+Consider: http://purl.obolibrary.org/obo/MONDO_0019006
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019655
+Label(s): obsolete sporadic idiopathic steroid-resistant nephrotic syndrome with focal segmental hyalinosis
+Consider: http://purl.obolibrary.org/obo/MONDO_0019401
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019656
+Label(s): obsolete sporadic idiopathic steroid-resistant nephrotic syndrome with diffuse mesangial sclerosis
+Consider: http://purl.obolibrary.org/obo/MONDO_0019401
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019738
+Label(s): obsolete atypical hemolytic-uremic syndrome with H factor anomaly
+Consider: http://purl.obolibrary.org/obo/MONDO_0035290
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019752
+Label(s): pediatric Castleman disease
+Consider: http://purl.obolibrary.org/obo/MONDO_0015564
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019770
+Label(s): obsolete X-linked dominant intellectual disability-epilepsy syndrome
+Consider: http://purl.obolibrary.org/obo/MONDO_0016160
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019821
+Label(s): obsolete aneurysm or dilatation of ascending aorta
+Consider: http://purl.obolibrary.org/obo/MONDO_0019625
+
+Class: http://purl.obolibrary.org/obo/MONDO_0019986
+Label(s): obsolete sporadic idiopathic steroid-resistant nephrotic syndrome with collapsing glomerulopathy
+Consider: http://purl.obolibrary.org/obo/MONDO_0019401
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020173
+Label(s): benign tumor of palpebral epidermis
+Consider: http://purl.obolibrary.org/obo/MONDO_0020172
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020183
+Label(s): obsolete neurogenic palpebral tumor
+Consider: http://purl.obolibrary.org/obo/MONDO_0002235
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020252
+Label(s): obsolete essential strabismus
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020353
+Label(s): obsolete von Hippel anomaly
+Consider: http://purl.obolibrary.org/obo/MONDO_0011414
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020477
+Label(s): obsolete progeria-associated arthropathy
+Consider: http://purl.obolibrary.org/obo/MONDO_0005554
+
+Class: http://purl.obolibrary.org/obo/MONDO_0020651
+Label(s): mixed germ cell tumor of vulva
+Consider: http://purl.obolibrary.org/obo/MONDO_0020650
+
+Class: http://purl.obolibrary.org/obo/MONDO_0021017
+Label(s): synaptopathy
+Consider: http://purl.obolibrary.org/obo/MONDO_0005071
+
+Class: http://purl.obolibrary.org/obo/MONDO_0022454
+Label(s): angiosarcoma of the scalp
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0022770
+Label(s): obsolete circumscribed cutaneous aplasia of the vertex
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0023224
+Label(s): inherited reflex epilepsy
+Replaced by: none
 
 Class: http://purl.obolibrary.org/obo/MONDO_0035642
-Label(s): mixed phenotype acute leukemia with t(v;11q23.3)
+Label(s): obsolete mixed phenotype acute leukemia with t(v;11q23.3)
 Replaced by: http://purl.obolibrary.org/obo/MONDO_0850450
 
 Class: http://purl.obolibrary.org/obo/MONDO_0035941
-Label(s): B-lymphoblastic leukemia/lymphoma with t(v;11q23.3)
+Label(s): obsolete B-lymphoblastic leukemia/lymphoma with t(v;11q23.3)
 Replaced by: http://purl.obolibrary.org/obo/MONDO_0850156
 
 Class: http://purl.obolibrary.org/obo/MONDO_0035942
-Label(s): B-lymphoblastic leukemia/lymphoma with t(12;21)(p13.2;q22.1)
+Label(s): obsolete B-lymphoblastic leukemia/lymphoma with t(12;21)(p13.2;q22.1)
 Replaced by: http://purl.obolibrary.org/obo/MONDO_0850157
 
+Class: http://purl.obolibrary.org/obo/MONDO_0037938
+Label(s): inborn disorder of aspartate family metabolism
+Replaced by: none
+
+Class: http://purl.obolibrary.org/obo/MONDO_0042973
+Label(s): familial osteosclerosis
+Replaced by: none
+
 Class: http://purl.obolibrary.org/obo/MONDO_0044923
-Label(s): acute myeloid leukemia with mutated NPM1
+Label(s): obsolete acute myeloid leukemia with mutated NPM1
 Replaced by: http://purl.obolibrary.org/obo/MONDO_0018437
 
+Class: http://purl.obolibrary.org/obo/MONDO_0100068
+Label(s): SLC10A7-congenital disorder of glycosylation
+Replaced by: http://purl.obolibrary.org/obo/MONDO_0032703
+
 Class: http://purl.obolibrary.org/obo/MONDO_0979233
-Label(s): immunodysregulation with variable immunodeficiency and autoimmunity
+Label(s): obsolete immunodysregulation with variable immunodeficiency and autoimmunity
 Replaced by: http://purl.obolibrary.org/obo/MONDO_0800139
-
-Class: http://www.ebi.ac.uk/efo/EFO_0005138
-Label(s): obsolete_acquired long QT syndrome
-Replaced by: http://purl.obolibrary.org/obo/MONDO_1060292
-
-Class: http://www.ebi.ac.uk/efo/EFO_0700060
-Label(s): obsolete_Duchenne and Becker muscular dystrophy
-Replaced by: http://purl.obolibrary.org/obo/MONDO_0700285
-
-Class: http://www.orpha.net/ORDO/Orphanet_79277
-Label(s): obsolete_Congenital erythropoietic porphyria
-Replaced by: http://purl.obolibrary.org/obo/MONDO_0009902
 
 ----------------------------------
 4. Scope of the Ontology

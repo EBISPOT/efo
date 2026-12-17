@@ -239,6 +239,8 @@ A continuant cannot be part of an occurrent: use &apos;participates in&apos;. An
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000000">
         <obo:IAO_0000115>A material entity of anatomical origin (part of or deriving from an organism) that has as its parts a maximally connected cell compartment surrounded by a plasma membrane.</obo:IAO_0000115>
+        <obo:IAO_0000116 xml:lang="en">CL and GO definitions of cell differ based on inclusive or exclusive of cell wall, etc.</obo:IAO_0000116>
+        <obo:IAO_0000116 xml:lang="en">We struggled with this definition. We are worried about circularity. We also considered requiring the capability of metabolism.</obo:IAO_0000116>
         <oboInOwl:hasDbXref>CALOHA:TS-2035</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>FBbt:00007002</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>FMA:68646</oboInOwl:hasDbXref>
@@ -2087,7 +2089,7 @@ These cells also play other functions beyond immune defense. They are involved i
         <oboInOwl:hasDbXref>PMID:15153310</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PMID:16455980</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PMID:19671378</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>PMID:212366338</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:21236338</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PMID:9354811</oboInOwl:hasDbXref>
     </owl:Axiom>
     <owl:Axiom>
@@ -2135,27 +2137,24 @@ These cells also play other functions beyond immune defense. They are involved i
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000099">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000540"/>
-        <obo:IAO_0000115>Most generally any neuron which is not motor or sensory. Interneurons may also refer to neurons whose axons remain within a particular brain region as contrasted with projection neurons which have axons projecting to other brain regions.</obo:IAO_0000115>
+        <obo:IAO_0000115>A neuron that is neither a sensory neuron nor an efferent (motor or neurosecretory) neuron: it receives synaptic input mainly from other neurons and makes synaptic output mainly onto other neurons within the nervous system. Interneurons include local interneurons and projection neurons.</obo:IAO_0000115>
+        <obo:IAO_0000233 rdf:resource="https://github.com/obophenotype/cell-ontology/issues/3837"/>
         <oboInOwl:hasDbXref>BTO:0003811</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>FBbt:00005125</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>FMA:67313</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>WBbt:0005113</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ZFA:0009051</oboInOwl:hasDbXref>
-        <oboInOwl:hasRelatedSynonym>CNS interneuron</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:hasExactSynonym>association neuron</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>interneuron</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>internuncial neuron</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#cellxgene_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#human_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#mouse_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/uberon/core#human_reference_atlas"/>
-        <rdfs:label>interneuron</rdfs:label>
+        <rdfs:comment>&apos;Sensu lato&apos; means &apos;in the broad sense&apos;; it is not a taxon restriction. Elsewhere in CL, &apos;sensu&apos; is used only with taxa (e.g. &apos;CNS neuron (sensu Vertebrata)&apos;). Usage of &apos;interneuron&apos; differs between fields. (1) In invertebrate neurobiology and in general textbooks, an interneuron is any neuron that is neither sensory nor motor; this includes projection neurons (e.g. insect antennal lobe projection neurons, &apos;projection/relay interneurons&apos;) as well as local neurons. (2) In the vertebrate spinal cord, interneurons are neurons whose axons stay within the spinal cord, including long-range commissural and propriospinal neurons, as opposed to motor neurons and ascending tract (projection) neurons. (3) In the enteric nervous system, interneurons are neurons that are neither intrinsic primary afferent neurons nor motor neurons; many project long distances along the gut. Similar usage (&apos;local circuit neuron&apos;) applies to intrinsic cardiac and other intramural ganglia. (4) In the vertebrate brain and retina, &apos;interneuron&apos; usually means a local circuit neuron whose axon stays within the region that contains its soma, as opposed to that region&apos;s projection (principal) neurons; for this sense use &apos;local interneuron&apos; (CL:0004001). All four usages follow one pattern: an interneuron of a structure has its soma and axon within that structure. They differ in which structure is meant: the whole nervous system, the spinal cord, the enteric nervous system, or a brain region. This class covers all of these senses; &apos;local interneuron&apos; and &apos;projection neuron&apos; are subclasses of it.</rdfs:comment>
+        <rdfs:label>interneuron (sensu lato)</rdfs:label>
         <skos:prefLabel>interneuron</skos:prefLabel>
     </owl:Class>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000099"/>
-        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>Most generally any neuron which is not motor or sensory. Interneurons may also refer to neurons whose axons remain within a particular brain region as contrasted with projection neurons which have axons projecting to other brain regions.</owl:annotatedTarget>
-        <oboInOwl:hasDbXref>GOC:tfm</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>MESH:D007395</oboInOwl:hasDbXref>
-    </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000099"/>
         <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
@@ -2299,8 +2298,10 @@ Key components of motor neurons include the cell body (soma), dendrites, and axo
     <!-- http://purl.obolibrary.org/obo/CL_0000112 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000112">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000099"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000540"/>
         <obo:IAO_0000115>A neuron of the invertebrate central nervous system. This neuron innervates the central complex (CX) of an invertebrate brain and it forms columnar patterns with its dendrites. It is involved in navigation and spatial processing.</obo:IAO_0000115>
+        <obo:IAO_0000233 rdf:resource="https://github.com/obophenotype/cell-ontology/issues/3837"/>
         <rdfs:comment>Columnar neurons have been widely studied in Diptera, locusts, honey bees and other insects. In the mammalian brain, a &quot;columnar organisation&quot; is referred to neurons of the neocortex, however these differ from columnar neurons which are found in the insects central nervous system.</rdfs:comment>
         <rdfs:label>columnar neuron</rdfs:label>
     </owl:Class>
@@ -4412,6 +4413,7 @@ Tissue-resident macrophages are diverse and heterogenous, likely as a result of 
         <oboInOwl:hasDbXref>PMID:15749908</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PMID:19256306</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PMID:19727116</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:21316034</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PMID:29713660</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PMID:37873034</oboInOwl:hasDbXref>
     </owl:Axiom>
@@ -5955,7 +5957,7 @@ Despite their critical roles in host defense, an overactive Th2 response can als
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000553">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000763"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000839"/>
-        <obo:IAO_0000115>The earliest cytologically identifiable precursor in the thrombocytic series. This cell is capable of endomitosis and lacks expression of hematopoieitic lineage markers (lin-negative).</obo:IAO_0000115>
+        <obo:IAO_0000115>The earliest cytologically identifiable precursor in the thrombocytic series. This cell is capable of endomitosis and lacks expression of hematopoietic lineage markers (lin-negative).</obo:IAO_0000115>
         <oboInOwl:hasDbXref>BTO:0001164</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>CALOHA:TS-0610</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>FMA:84235</oboInOwl:hasDbXref>
@@ -5980,7 +5982,7 @@ Despite their critical roles in host defense, an overactive Th2 response can als
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000553"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>The earliest cytologically identifiable precursor in the thrombocytic series. This cell is capable of endomitosis and lacks expression of hematopoieitic lineage markers (lin-negative).</owl:annotatedTarget>
+        <owl:annotatedTarget>The earliest cytologically identifiable precursor in the thrombocytic series. This cell is capable of endomitosis and lacks expression of hematopoietic lineage markers (lin-negative).</owl:annotatedTarget>
         <oboInOwl:hasDbXref>GOC:dsd</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>GOC:tfm</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ISBN:0721601464</oboInOwl:hasDbXref>
@@ -6185,6 +6187,7 @@ Their primary role is to generate mature granulocytes and monocytes, essential c
     <!-- http://purl.obolibrary.org/obo/CL_0000558 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000558">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000151"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000764"/>
         <obo:IAO_0000115>An immature erythrocyte that changes the protein composition of its plasma membrane by exosome formation and extrusion. The types of protein removed differ between species though removal of the transferrin receptor is apparent in mammals and birds.</obo:IAO_0000115>
         <oboInOwl:hasDbXref>BTO:0001173</oboInOwl:hasDbXref>
@@ -6759,24 +6762,34 @@ Beyond their role in host defense, alveolar macrophages contribute to tissue rem
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000000"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000066"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0002563"/>
-        <obo:IAO_0000115>An epithelial cell that has its apical plasma membrane folded into microvilli to provide ample surface for the absorption of nutrients from the intestinal lumen.</obo:IAO_0000115>
+        <obo:IAO_0000115>An epithelial cell that has its apical plasma membrane folded into microvilli to provide ample surface for absorption from the intestinal lumen. This covers both the large and small intestine.</obo:IAO_0000115>
+        <terms:contributor>https://orcid.org/0000-0001-9610-7627</terms:contributor>
+        <terms:contributor>https://orcid.org/0000-0003-2034-601X</terms:contributor>
+        <oboInOwl:hasBroadSynonym>enterocyte</oboInOwl:hasBroadSynonym>
         <oboInOwl:hasDbXref>BTO:0000398</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>FMA:62122</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>MESH:D020895</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ZFA:0009269</oboInOwl:hasDbXref>
-        <oboInOwl:hasNarrowSynonym>differentiated enterocyte</oboInOwl:hasNarrowSynonym>
-        <oboInOwl:hasNarrowSynonym>mature enterocyte</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasExactSynonym>differentiated enterocyte</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#cellxgene_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#human_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#mouse_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/uberon/core#human_reference_atlas"/>
-        <rdfs:label>enterocyte</rdfs:label>
+        <rdfs:label>mature enterocyte</rdfs:label>
     </owl:Class>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000584"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>An epithelial cell that has its apical plasma membrane folded into microvilli to provide ample surface for the absorption of nutrients from the intestinal lumen.</owl:annotatedTarget>
+        <owl:annotatedTarget>An epithelial cell that has its apical plasma membrane folded into microvilli to provide ample surface for absorption from the intestinal lumen. This covers both the large and small intestine.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:33290721</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>SANBI:mhl</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000584"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym"/>
+        <owl:annotatedTarget>enterocyte</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:33290721</oboInOwl:hasDbXref>
+        <rdfs:comment>former primary label, class label updated to reflect definition</rdfs:comment>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000584"/>
@@ -6786,17 +6799,10 @@ Beyond their role in host defense, alveolar macrophages contribute to tissue rem
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000584"/>
-        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
         <owl:annotatedTarget>differentiated enterocyte</owl:annotatedTarget>
+        <terms:contributor>https://orcid.org/0000-0001-9610-7627</terms:contributor>
         <oboInOwl:hasDbXref>PMID:33290721</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>https://orcid.org/0000-0001-9610-7627</oboInOwl:hasDbXref>
-    </owl:Axiom>
-    <owl:Axiom>
-        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000584"/>
-        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym"/>
-        <owl:annotatedTarget>mature enterocyte</owl:annotatedTarget>
-        <oboInOwl:hasDbXref>PMID:33290721</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>https://orcid.org/0000-0001-9610-7627</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
@@ -6884,8 +6890,10 @@ Beyond their role in host defense, alveolar macrophages contribute to tissue rem
     <!-- http://purl.obolibrary.org/obo/CL_0000598 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000598">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000099"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000540"/>
         <obo:IAO_0000115>Pyramidal neurons have a pyramid-shaped soma with a single axon, a large apical dendrite and multiple basal dendrites. The apex and an apical dendrite typically point toward the pial surface and other dendrites and an axon emerging from the base. The axons may have local collaterals but also project outside their region. Pyramidal neurons are found in the cerebral cortex, the hippocampus, and the amygdala.</obo:IAO_0000115>
+        <obo:IAO_0000233 rdf:resource="https://github.com/obophenotype/cell-ontology/issues/3837"/>
         <terms:description>Pyramidal neurons, or pyramidal cells, are a distinctive type of neuron named for the triangular shape of their soma, or cell body. The primary characteristic of these neurons is a large apical dendrite that ascends toward the cortical surface, numerous basal dendrites, and a single axon. These neurons are found within parts of the brain including the cerebral cortex, the hippocampus, and the amygdala, playing a critical role in cortex communication, cognitive function, and the relay of information within the brain&apos;s neural network.
 Functional roles of pyramidal neurons depend largely on their localization. However, all types of these neurons serve as principal cells within the grey matter of the brain, transmitting signals over long distances. Primarily, pyramidal cells function as excitatory neurons; they disseminate action potential outputs to other neurons which they are connected to across the synapse. In the cerebral cortex, pyramidal neurons are paramount for sensory perception and motor command, while those located in the hippocampus involve in memory and learning processes.
 Firing properties of these neurons such as regular spiking and bursting are notable features thought to play a role in synaptic plasticity and signaling. Together, their unique anatomical structure and intricate connectivity underpin their critical function in brain neural networks, significantly contributing to human cognitive abilities. In addition, abnormalities in pyramidal neurons have been linked to a range of neurodegenerative and psychiatric disorders, emphasizing their importance in maintaining healthy neural function.
@@ -6896,7 +6904,6 @@ Firing properties of these neurons such as regular spiking and bursting are nota
         <oboInOwl:hasDbXref>FMA:86775</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>NIFSTD:sao862606388</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ZFA:0009273</oboInOwl:hasDbXref>
-        <oboInOwl:hasExactSynonym>projection neuron</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>pyramidal cell</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#BDS_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#cellxgene_subset"/>
@@ -7709,7 +7716,7 @@ The importance of podocytes is further emphasized by the effects of their damage
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000669">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000000"/>
-        <obo:IAO_0000115>An elongated, contractile cell found wrapped about precapillary arterioles outside the basement membrane. Pericytes are present in capillaries where proper adventitia and muscle layer are missing (thus distingushing this cell type from adventitial cells). They are relatively undifferentiated and may become fibroblasts, macrophages, or smooth muscle cells.</obo:IAO_0000115>
+        <obo:IAO_0000115>An elongated, contractile cell found wrapped about precapillary arterioles outside the basement membrane. Pericytes are present in capillaries where proper adventitia and muscle layer are missing (thus distinguishing this cell type from adventitial cells). They are relatively undifferentiated and may become fibroblasts, macrophages, or smooth muscle cells.</obo:IAO_0000115>
         <terms:description>Pericytes, also known as Rouget cells, are a type of cell embedded in the wall of small blood vessels such as capillaries and venules. Not only do these cells share a basement membrane with endothelial cells, but they also have a direct physical contact with them, forming the blood-brain and blood-retinal barrier. They are an essential component of the neurovascular unit, a structure critical for maintaining brain homeostasis and a consistent neural microenvironment.
 Pericytes play a crucial role in the regulation of microvascular blood flow and permeability. They dynamically respond to changes in blood flow and can relax or contract like smooth muscle cells, thereby controlling capillary diameter and blood flow to the tissues. Moreover, pericytes contribute significantly to the regulation of endothelial cell proliferation and migration, implying their vital role in angiogenesis and the stability of blood vessels. Their ability to differentiate into multiple cell types, including fibroblasts, macrophages, and smooth muscle cells, reveals their importance in tissue repair and remodeling.
 Furthermore, pericytes have demonstrated functions in regulating immune and inflammatory responses. Pericytes also collaborate with endothelial cells in preserving the integrity of the blood-brain barrier, thus protecting the central nervous system from potential damage due to harmful substances and pathogens.
@@ -7735,7 +7742,7 @@ Furthermore, pericytes have demonstrated functions in regulating immune and infl
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000669"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>An elongated, contractile cell found wrapped about precapillary arterioles outside the basement membrane. Pericytes are present in capillaries where proper adventitia and muscle layer are missing (thus distingushing this cell type from adventitial cells). They are relatively undifferentiated and may become fibroblasts, macrophages, or smooth muscle cells.</owl:annotatedTarget>
+        <owl:annotatedTarget>An elongated, contractile cell found wrapped about precapillary arterioles outside the basement membrane. Pericytes are present in capillaries where proper adventitia and muscle layer are missing (thus distinguishing this cell type from adventitial cells). They are relatively undifferentiated and may become fibroblasts, macrophages, or smooth muscle cells.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>GOC:dsd</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>GOC:tfm</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ISBN:0721662544</oboInOwl:hasDbXref>
@@ -8883,20 +8890,20 @@ The potential of plasmacytoid dendritic cells for antigen presentations to naive
 
 (This extended description was generated by ChatGPT and reviewed by the CellGuide team, who added references, and by the CL editors, who approved it for inclusion in CL. It may contain information that applies only to some subtypes and species, and so should not be considered definitional.)</terms:description>
         <oboInOwl:hasDbXref>BTO:0004625</oboInOwl:hasDbXref>
-        <oboInOwl:hasExactSynonym>DC2</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>IPC</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>T-associated plasma cell</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>interferon-producing cell</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>lymphoid dendritic cell</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>pDC</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>plasmacytoid T cell</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>plasmacytoid cell</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>plasmacytoid monocyte</oboInOwl:hasExactSynonym>
-        <oboInOwl:hasExactSynonym>type 2 DC</oboInOwl:hasExactSynonym>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#blood_and_immune_upper_slim"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#cellxgene_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#human_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#mouse_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/uberon/core#human_reference_atlas"/>
+        <rdfs:comment>Recent evidence indicates that plasmacytoid dendritic cells (also referred to as plasmacytoid cells, PCs) are ontogenetically distinct from conventional dendritic cells (cDCs): they predominantly originate from a progenitor distinct from that which gives rise to most cDCs, they mainly have a lymphoid origin, and their gene expression profile is different from that of cDCs [PMID:33481643].</rdfs:comment>
         <rdfs:label>plasmacytoid dendritic cell</rdfs:label>
         <rdfs:seeAlso>https://cellxgene.cziscience.com/cellguide/CL_0000784</rdfs:seeAlso>
     </owl:Class>
@@ -8925,6 +8932,12 @@ The potential of plasmacytoid dendritic cells for antigen presentations to naive
         <oboInOwl:hasDbXref>DOI:10.1016/j.immuni.2007.06.006</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>DOI:10.1016/j.immuni.2018.12.027</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>DOI:10.1038/nri3865</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000784"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>plasmacytoid cell</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:33481643</oboInOwl:hasDbXref>
     </owl:Axiom>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000784"/>
@@ -10456,7 +10469,7 @@ Critical mutations required for the maturation of the BCR happen in stages while
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000818">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000236"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000945"/>
-        <obo:IAO_0000115>An immature B cell of an intermediate stage between the pre-B cell stage and the mature naive stage with the phenotype surface IgM-positive and CD19-positive, and are subject to the process of B cell selection. A transitional B cell migrates from the bone marrow into the peripheral circulation, and then to the spleen.</obo:IAO_0000115>
+        <obo:IAO_0000115>A B cell of an intermediate stage between the pre-B cell stage and the mature naive stage with the phenotype surface IgM-positive and CD19-positive, and are subject to the process of B cell selection. A transitional B cell migrates from the bone marrow into the peripheral circulation, and then to the spleen.</obo:IAO_0000115>
         <terms:description>Transitional stage B cells represent an intermediary stage in B cell development between immature B cells, which are produced within the bone marrow, and mature B cells, which circulate in the blood and peripheral lymphoid tissues. Transitional B cells migrate from the bone marrow to secondary lymphoid organs, usually the spleen. Transitional B cells may still undergo negative and positive selection processes to remove self-reactive B cells and to enhance survival and clonal expansion of antigen-specific cells, respectively. Transitional B cells can mature into either follicular B cells in the splenic follicles following tonic or strong B cell receptor (BCR) signaling and BAFF signaling, or marginal zone B cells between the red and white pulp of the spleen following weak BCR signaling and Notch2 signaling. Some transitional B cells themselves also possess regulatory B cell functions.
 
 (This extended description was generated by ChatGPT and reviewed by the CellGuide team, who added references, and by the CL editors, who approved it for inclusion in CL. It may contain information that applies only to some subtypes and species, and so should not be considered definitional.)</terms:description>
@@ -10479,7 +10492,7 @@ Critical mutations required for the maturation of the BCR happen in stages while
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000818"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>An immature B cell of an intermediate stage between the pre-B cell stage and the mature naive stage with the phenotype surface IgM-positive and CD19-positive, and are subject to the process of B cell selection. A transitional B cell migrates from the bone marrow into the peripheral circulation, and then to the spleen.</owl:annotatedTarget>
+        <owl:annotatedTarget>A B cell of an intermediate stage between the pre-B cell stage and the mature naive stage with the phenotype surface IgM-positive and CD19-positive, and are subject to the process of B cell selection. A transitional B cell migrates from the bone marrow into the peripheral circulation, and then to the spleen.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>GOC:add</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>GO_REF:0000031</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ISBN:0781735149</oboInOwl:hasDbXref>
@@ -11413,7 +11426,7 @@ Pro-T cells are a key constituent of the immune system, presenting a critical st
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000843">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000822"/>
-        <obo:IAO_0000115>A resting mature B cell that has the phenotype IgM-positive, IgD-positive, CD23-positive and CD21-positive, and found in the B cell follicles of the white pulp of the spleen or the corticol areas of the peripheral lymph nodes. This cell type is also described as being CD19-positive, B220-positive, AA4-negative, CD43-negative, and CD5-negative.</obo:IAO_0000115>
+        <obo:IAO_0000115>A resting mature B cell that has the phenotype IgM-positive, IgD-positive, CD23-positive and CD21-positive, and found in the B cell follicles of the white pulp of the spleen or the cortical areas of the peripheral lymph nodes. This cell type is also described as being CD19-positive, B220-positive, AA4-negative, CD43-negative, and CD5-negative.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>Fo B cell</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>Fo B-cell</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>follicular B lymphocyte</oboInOwl:hasExactSynonym>
@@ -11428,7 +11441,7 @@ Pro-T cells are a key constituent of the immune system, presenting a critical st
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000843"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>A resting mature B cell that has the phenotype IgM-positive, IgD-positive, CD23-positive and CD21-positive, and found in the B cell follicles of the white pulp of the spleen or the corticol areas of the peripheral lymph nodes. This cell type is also described as being CD19-positive, B220-positive, AA4-negative, CD43-negative, and CD5-negative.</owl:annotatedTarget>
+        <owl:annotatedTarget>A resting mature B cell that has the phenotype IgM-positive, IgD-positive, CD23-positive and CD21-positive, and found in the B cell follicles of the white pulp of the spleen or the cortical areas of the peripheral lymph nodes. This cell type is also described as being CD19-positive, B220-positive, AA4-negative, CD43-negative, and CD5-negative.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>GOC:add</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>GOC:dsd</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>ISBN:0781735149</oboInOwl:hasDbXref>
@@ -13204,6 +13217,7 @@ However, dysfunction of M2 macrophages can be harmful. Alternatively activated m
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#cellxgene_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#human_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#mouse_subset"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/uberon/core#human_reference_atlas"/>
         <rdfs:label>immature NK T cell</rdfs:label>
     </owl:Class>
     <owl:Axiom>
@@ -14574,7 +14588,7 @@ This cell type represents the stage subsequent to pro-B cells but precedes pre-B
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0000959">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000818"/>
-        <obo:IAO_0000115>A transitional stage B cell that has the phenotype surface IgM-positive, surface IgD-postive, CD21-positive, CD23-positive, CD62L-negative, CD93-positive and is located in the splenic B follicles. This cell type has also been described as IgM-high, CD19-positive, B220-positive, AA4-positive, and CD23-positive.</obo:IAO_0000115>
+        <obo:IAO_0000115>A transitional stage B cell that has the phenotype surface IgM-positive, surface IgD-positive, CD21-positive, CD23-positive, CD62L-negative, CD93-positive and is located in the splenic B follicles. This cell type has also been described as IgM-high, CD19-positive, B220-positive, AA4-positive, and CD23-positive.</obo:IAO_0000115>
         <oboInOwl:hasExactSynonym>T2 B lymphocyte</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>T2 B-cell</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>T2 B-lymphocyte</oboInOwl:hasExactSynonym>
@@ -14587,7 +14601,7 @@ This cell type represents the stage subsequent to pro-B cells but precedes pre-B
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0000959"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>A transitional stage B cell that has the phenotype surface IgM-positive, surface IgD-postive, CD21-positive, CD23-positive, CD62L-negative, CD93-positive and is located in the splenic B follicles. This cell type has also been described as IgM-high, CD19-positive, B220-positive, AA4-positive, and CD23-positive.</owl:annotatedTarget>
+        <owl:annotatedTarget>A transitional stage B cell that has the phenotype surface IgM-positive, surface IgD-positive, CD21-positive, CD23-positive, CD62L-negative, CD93-positive and is located in the splenic B follicles. This cell type has also been described as IgM-high, CD19-positive, B220-positive, AA4-positive, and CD23-positive.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>GOC:dsd</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>GOC:msz</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>GOC:tfm</oboInOwl:hasDbXref>
@@ -16127,7 +16141,7 @@ In addition to their role in antigen presentation, cDCs have other important fun
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0001020">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000841"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0001015"/>
-        <obo:IAO_0000115>Mature CD8-alpha-low Langerhans cell is a CD8-alpha-low Langerhans cell that that is CD80-high, CD86-high, MHCII-high and is CD83-positive.</obo:IAO_0000115>
+        <obo:IAO_0000115>Mature CD8-alpha-low Langerhans cell is a CD8-alpha-low Langerhans cell that is CD80-high, CD86-high, MHCII-high and is CD83-positive.</obo:IAO_0000115>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#human_subset"/>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#mouse_subset"/>
         <rdfs:comment>These markers are associated with mouse cells. Originally described in the dendritic cell ontology (DC_CL:0000031)(PMID:19243617).</rdfs:comment>
@@ -16136,7 +16150,7 @@ In addition to their role in antigen presentation, cDCs have other important fun
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0001020"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>Mature CD8-alpha-low Langerhans cell is a CD8-alpha-low Langerhans cell that that is CD80-high, CD86-high, MHCII-high and is CD83-positive.</owl:annotatedTarget>
+        <owl:annotatedTarget>Mature CD8-alpha-low Langerhans cell is a CD8-alpha-low Langerhans cell that is CD80-high, CD86-high, MHCII-high and is CD83-positive.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>GOC:amm</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>GO_REF:0000031</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PMCID:PMC2346585</oboInOwl:hasDbXref>
@@ -16219,7 +16233,7 @@ In addition to their role in antigen presentation, cDCs have other important fun
         <oboInOwl:hasDbXref>GOC:amm</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>GOC:tfm</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>GO_REF:0000031</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>PMID:1261582</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:12615892</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PMID:17952047</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>http://www.immgen.org/index_content.html</oboInOwl:hasDbXref>
     </owl:Axiom>
@@ -16746,7 +16760,7 @@ However, ILC3s can also contribute to the development of inflammatory diseases s
         <owl:annotatedTarget>A megakaryocyte erythroid progenitor cell is CD34-positive, CD38-positive and is IL3-receptor alpha-negative and CD45RA-negative.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>GOC:tfm</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PMID:12615892</oboInOwl:hasDbXref>
-        <oboInOwl:hasDbXref>PMID:190227700</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:19022770</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
@@ -17706,6 +17720,7 @@ The main function of pre-conventional dendritic cells is to constantly replenish
         <oboInOwl:creation_date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2009-10-29T04:17:38Z</oboInOwl:creation_date>
         <oboInOwl:hasBroadSynonym>NKT.44+.NK1.1-.Th</oboInOwl:hasBroadSynonym>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#mouse_subset"/>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/uberon/core#human_reference_atlas"/>
         <rdfs:comment>The immature NK T cell stage” (I–IV) represents mouse-specific stages used to define iNKT cell development. The immature NK T cells in humans typically exhibit a CD161low; CD4+ phenotype.</rdfs:comment>
         <rdfs:label>immature NK T cell stage IV, mouse</rdfs:label>
     </owl:Class>
@@ -21345,7 +21360,6 @@ The relative number of intermediate monocytes in the bloodstream increases under
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0002394">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000782"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000784"/>
         <obo:IAO_0000115>A myeloid dendritic cell found in the blood, lymph nodes, tonsil, bone marrow, and spleen that is CD141-positive (BDCA-3), XCR1-positive, and Clec9A-positive. This cell-type can cross-present antigen to CD8-positive T cells and can produce inteferon-beta.</obo:IAO_0000115>
         <terms:contributor rdf:resource="https://orcid.org/0000-0003-1980-3228"/>
         <terms:description>CD141-positive myeloid dendritic cells represent one of the conventional myeloid dendritic cell subsets, which have been categorized based upon their expression of the cell surface markers CD1c and CD141. However, these markers have limitations as both may be expressed on multiple cell types. The more commonly accepted nomenclature of these cell types is conventional dendritic cell 1 (cDC1) for CD141+ dendritic cells and conventional dendritic cell 2 (cDC2) for CD1c+ dendritic cells.
@@ -23321,7 +23335,7 @@ TA: Transit Amplifying Cells</rdfs:comment>
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0002475">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0002471"/>
-        <obo:IAO_0000115>A MHC-II-negative classical monocyte located in lymphoid tissue that is F4/80-positive, CD11c-intermediate, and CD11b-high.</obo:IAO_0000115>
+        <obo:IAO_0000115>A MHC-II-negative non-classical monocyte located in lymphoid tissue that is F4/80-positive, CD11c-intermediate, and CD11b-high.</obo:IAO_0000115>
         <terms:contributor rdf:resource="https://orcid.org/0000-0003-1980-3228"/>
         <oboInOwl:creation_date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2010-11-23T04:09:09Z</oboInOwl:creation_date>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#mouse_subset"/>
@@ -23330,7 +23344,7 @@ TA: Transit Amplifying Cells</rdfs:comment>
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0002475"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>A MHC-II-negative classical monocyte located in lymphoid tissue that is F4/80-positive, CD11c-intermediate, and CD11b-high.</owl:annotatedTarget>
+        <owl:annotatedTarget>A MHC-II-negative non-classical monocyte located in lymphoid tissue that is F4/80-positive, CD11c-intermediate, and CD11b-high.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>GOC:tfm</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>http://www.immgen.org/index_content.html</oboInOwl:hasDbXref>
     </owl:Axiom>
@@ -23598,7 +23612,7 @@ In addition to their central role in maintaining the integrity of epithelial bar
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0002507">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000990"/>
-        <obo:IAO_0000115>A dermal dendritic cell isolated from skin draining lymph nodes that is langerin-positive, MHC-II-positive, and CD4-negative and CD8a-negative.</obo:IAO_0000115>
+        <obo:IAO_0000115>A dendritic cell originating in the dermis and isolated from skin draining lymph nodes that is langerin-positive, MHC-II-positive, and CD4-negative and CD8a-negative.</obo:IAO_0000115>
         <terms:contributor rdf:resource="https://orcid.org/0000-0003-1980-3228"/>
         <oboInOwl:creation_date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2011-01-21T01:57:00Z</oboInOwl:creation_date>
         <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/cl#human_subset"/>
@@ -23608,7 +23622,7 @@ In addition to their central role in maintaining the integrity of epithelial bar
     <owl:Axiom>
         <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/CL_0002507"/>
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
-        <owl:annotatedTarget>A dermal dendritic cell isolated from skin draining lymph nodes that is langerin-positive, MHC-II-positive, and CD4-negative and CD8a-negative.</owl:annotatedTarget>
+        <owl:annotatedTarget>A dendritic cell originating in the dermis and isolated from skin draining lymph nodes that is langerin-positive, MHC-II-positive, and CD4-negative and CD8a-negative.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>GOC:tfm</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>http://www.immgen.org/index_content.html</oboInOwl:hasDbXref>
     </owl:Axiom>
@@ -24247,6 +24261,7 @@ At the cellular level, these transitions involve significant changes in the elec
     <!-- http://purl.obolibrary.org/obo/CL_0002608 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/CL_0002608">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000099"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/CL_0000540"/>
         <obo:IAO_0000115>A neuron with a soma found in the hippocampus.</obo:IAO_0000115>
         <terms:contributor rdf:resource="https://orcid.org/0000-0003-1980-3228"/>
