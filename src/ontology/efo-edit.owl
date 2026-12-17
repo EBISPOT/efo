@@ -420343,6 +420343,13 @@ Smart-seq3 is a continuation and improvement of the Smart-seq technology, specif
 
     <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0022982">
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBA_2045275"/>
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990137"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0002137"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
         <obo:IAO_0000115>The maximum speed at which the blood flows through the aorta during the cardiac cycle, expressed as distance per unit of time.</obo:IAO_0000115>
         <dc:creator>Zoe May Pendlington</dc:creator>
         <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-01-19T15:25:27Z</dc:date>
@@ -420350,6 +420357,7 @@ Smart-seq3 is a continuation and improvement of the Smart-seq technology, specif
         <oboInOwl:hasExactSynonym>APV</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>PAV</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>aortic peak velocity</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>aortic valve peak velocity</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>maximum aortic velocity</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>peak aortic blood flow velocity</oboInOwl:hasExactSynonym>
         <oboInOwl:hasExactSynonym>peak of aortic outflow velocity</oboInOwl:hasExactSynonym>
@@ -420361,6 +420369,13 @@ Smart-seq3 is a continuation and improvement of the Smart-seq technology, specif
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
         <owl:annotatedTarget>The maximum speed at which the blood flows through the aorta during the cardiac cycle, expressed as distance per unit of time.</owl:annotatedTarget>
         <efo:definition_citation>PMID:38082205</efo:definition_citation>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0022982"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>aortic valve peak velocity</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:39915069</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:41419685</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
@@ -492188,6 +492203,108 @@ Smart-seq3 is a continuation and improvement of the Smart-seq technology, specif
         <owl:annotatedTarget>Quantification of the amount of iron acquired through dietary intake.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>PMID:23046549</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PMID:39683541</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990137 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990137">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0004298"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0002137"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A measurement of a structural or functional property of the aortic valve.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <obo:IAO_0000233>https://github.com/EBISPOT/efo/issues/2595</obo:IAO_0000233>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-16T12:00:00Z</dc:date>
+        <rdfs:label>aortic valve measurement</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990137"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A measurement of a structural or functional property of the aortic valve.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:40175013</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:41419685</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990138 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990138">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/OBA_2045275"/>
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990137"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0002137"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A measurement of the mean pressure gradient across the aortic valve during systole.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <obo:IAO_0000233>https://github.com/EBISPOT/efo/issues/2595</obo:IAO_0000233>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-16T12:00:00Z</dc:date>
+        <oboInOwl:hasExactSynonym>mean aortic valve gradient</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>mean transaortic pressure gradient</oboInOwl:hasExactSynonym>
+        <rdfs:label>aortic valve mean gradient</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990138"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A measurement of the mean pressure gradient across the aortic valve during systole.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:40175013</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:41419685</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990138"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>mean aortic valve gradient</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:41049310</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990138"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasExactSynonym"/>
+        <owl:annotatedTarget>mean transaortic pressure gradient</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:34315571</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://www.ebi.ac.uk/efo/EFO_0990139 -->
+
+    <owl:Class rdf:about="http://www.ebi.ac.uk/efo/EFO_0990139">
+        <rdfs:subClassOf rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990137"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UBERON_0002137"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A measurement of the cross-sectional opening area of the aortic valve during systole.</obo:IAO_0000115>
+        <obo:IAO_0000117>AI agent</obo:IAO_0000117>
+        <obo:IAO_0000233>https://github.com/EBISPOT/efo/issues/2595</obo:IAO_0000233>
+        <dc:date rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2026-12-16T12:00:00Z</dc:date>
+        <oboInOwl:hasRelatedSynonym>AVA</oboInOwl:hasRelatedSynonym>
+        <rdfs:label>aortic valve area</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990139"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A measurement of the cross-sectional opening area of the aortic valve during systole.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:22798520</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:40175013</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:41419685</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://www.ebi.ac.uk/efo/EFO_0990139"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym"/>
+        <owl:annotatedTarget>AVA</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PMID:22798520</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PMID:41419685</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
