@@ -15,7 +15,11 @@ their replacements) together with classes genuinely absent from the build
 (e.g. merged away upstream), which appear as further obsoleted entries. For
 the latter, the replacement is looked up in the upstream obsoletes table
 (the obsoletes query run over the pinned MONDO mirror), since EFO itself no
-longer records anything about them.
+longer records anything about them; a gone class from that upstream namespace
+which upstream does not deprecate is an error (it is live upstream and merely
+dropped out of the import). Classes absent from the previous release
+that return to the build already deprecated (e.g. restored obsolete MONDO
+seeds) are likewise listed as obsoleted, not as new classes.
 
 The script refuses to write notes whose inputs contradict each other (e.g. a
 "deleted" class that the obsoletes report still sees, which would mean the
@@ -152,6 +156,26 @@ def deleted_labels(body):
     return result
 
 
+def drop_class_blocks(body, iris):
+    """Remove the Bubastis blocks (from a "Class: <iri>" line up to the next
+    one) whose class is in iris, keeping the other blocks verbatim."""
+    blocks, current = [], []
+    for line in body.split("\n"):
+        if line.startswith("Class: ") and current:
+            blocks.append(current)
+            current = []
+        current.append(line)
+    if current:
+        blocks.append(current)
+    kept = []
+    for block in blocks:
+        m = re.match(r"^Class: (\S+)", block[0])
+        if m and m.group(1) in iris:
+            continue
+        kept.append("\n".join(block))
+    return "\n".join(kept).strip("\n")
+
+
 def ordinal_date(dt):
     day = dt.day
     if 11 <= day % 100 <= 13:
@@ -215,10 +239,17 @@ def main():
         fail("classes reported deleted are still present as obsoleted classes in "
              "obsoletes.tsv — the diff and the reports disagree: %s"
              % ", ".join(obsolete_but_deleted[:5]))
-    obsolete_and_new = [iri for iri in newly if iri in new_iris]
+    # A class absent from the previous release that enters this build already
+    # deprecated (e.g. an obsolete upstream seed restored after an earlier
+    # release dropped it) is not a new class: report it as obsoleted, with its
+    # replacement, and leave it out of the new-class list and count.
+    obsolete_and_new = sorted(iri for iri in newly if iri in new_iris)
+    for iri in obsolete_and_new:
+        print("generate_release_notes: NOTE: %s returns to the build already obsoleted; "
+              "listed as obsoleted, not new" % iri, file=sys.stderr)
     if obsolete_and_new:
-        fail("classes are simultaneously newly obsoleted and new to this version: %s"
-             % ", ".join(obsolete_and_new[:5]))
+        new_body = drop_class_blocks(new_body, set(obsolete_and_new))
+    n_added = len(new_iris) - len(obsolete_and_new)
 
     # One flat obsoleted list: newly deprecated classes, plus classes gone
     # from the build entirely (e.g. merged away upstream), labelled from the
@@ -236,6 +267,19 @@ def main():
         obsoleted[iri] = (label, repl, cons)
     removed_labels = deleted_labels(del_body)
     upstream = read_obsoletes(args.upstream_obsoletes) if args.upstream_obsoletes else {}
+    # A class gone from the build is only reported as obsoleted if its
+    # ontology agrees. For a namespace the upstream table covers (e.g. MONDO_),
+    # a gone class missing from that table is live upstream: it dropped out of
+    # the import (typically an unseeded BOT ancestor no longer needed), so it
+    # must be seeded rather than announced as obsolete.
+    upstream_ns = {iri.rsplit("_", 1)[0] + "_" for iri in upstream if "_" in iri}
+    live_upstream = sorted(iri for iri in del_iris
+                           if iri not in upstream
+                           and "_" in iri and iri.rsplit("_", 1)[0] + "_" in upstream_ns)
+    if live_upstream:
+        fail("classes gone from this build are not obsolete upstream (seed them in "
+             "iri_dependencies/ to keep them, or they would be misreported as "
+             "obsoleted): %s" % ", ".join(live_upstream))
     for iri in del_iris:
         repl, cons = upstream.get(iri, ("", ""))
         obsoleted[iri] = (removed_labels.get(iri, "(no label)"), repl, cons)
@@ -251,7 +295,7 @@ def main():
         "@@DATE@@": date,
         "@@CLASS_COUNT@@": format(read_class_count(args.class_counts), ","),
         "@@N_CHANGED@@": str(bub_counts["changed"]),
-        "@@N_ADDED@@": str(bub_counts["added"]),
+        "@@N_ADDED@@": str(n_added),
         "@@N_OBSOLETED@@": str(len(obsoleted)),
         "@@NEW_CLASSES@@": new_body or "None.",
         "@@MODIFIED_CLASSES@@": mod_body or "None.",
@@ -271,7 +315,7 @@ def main():
         f.write(notes)
     print("generate_release_notes: wrote %s (version %s: %d added, %d changed, "
           "%d obsoleted)"
-          % (args.output, args.version, bub_counts["added"], bub_counts["changed"],
+          % (args.output, args.version, n_added, bub_counts["changed"],
              len(obsoleted)))
 
 
