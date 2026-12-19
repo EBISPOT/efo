@@ -1,0 +1,48 @@
+# Every live class in the release with the branch of EFO it falls under: one
+# row per (term, branch). A term under several branches has a row for each; a
+# term under none of them has one row with branch "other". Obsolete terms have
+# no parents, so they come from obsolete-replacements.sparql instead, and
+# ../scripts/term_branches.py merges the two into efo-term-branches.csv: a
+# release file for consumers such as EBI Search that need the kind of each
+# term (disease, phenotype, measurement, ...) without walking the hierarchy.
+#
+# The branches are the roots in the VALUES list below: edit the list to add,
+# rename or drop one. Branch names are what the file prints; two roots may
+# share a name, and a term under both still gets one row for it.
+
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+prefix owl: <http://www.w3.org/2002/07/owl#>
+prefix obo: <http://purl.obolibrary.org/obo/>
+prefix efo: <http://www.ebi.ac.uk/efo/>
+
+SELECT ?term (MIN(STR(?lbl)) AS ?label) ?branch WHERE
+{
+  ?term a owl:Class .
+  FILTER (isIRI(?term))
+  FILTER NOT EXISTS { ?term owl:deprecated true }
+  OPTIONAL { ?term rdfs:label ?lbl }
+  OPTIONAL {
+    VALUES (?root ?rootBranch) {
+      (obo:MONDO_0000001 "disease")
+      (efo:EFO_0000651   "phenotype")
+      (efo:EFO_0001444   "measurement")
+      (obo:GO_0008150    "biological process")
+      (obo:GO_0003674    "molecular function")
+      (obo:CHEBI_24431   "chemical entity")
+      (obo:SO_0000704    "gene")
+      (efo:EFO_0000635   "anatomical entity")
+      (obo:CL_0000000    "cell")
+      (efo:EFO_0000324   "cell")
+      (obo:COB_0000022   "organism")
+      (obo:OBI_0000181   "population")
+      (efo:EFO_0000399   "developmental stage")
+      (obo:OBI_0000070   "assay")
+      (efo:EFO_0000487   "exposure")
+      (efo:EFO_0002571   "medical procedure")
+    }
+    ?term rdfs:subClassOf* ?root .
+  }
+  BIND (COALESCE(?rootBranch, "other") AS ?branch)
+}
+GROUP BY ?term ?branch
+ORDER BY ?term ?branch

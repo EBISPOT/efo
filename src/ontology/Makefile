@@ -322,8 +322,19 @@ nuclear_strike: $(SRC) foreign_axiom_diff
 # Release
 # ----------------------------------------
 # copy from staging area (this directory) to top-level
-release: $(BUILDDIR)/$(ONT).owl $(BUILDDIR)/$(ONT).obo $(BUILDDIR)/$(ONT).json $(BUILDDIR)/$(ONT)-base.owl
+release: $(BUILDDIR)/$(ONT).owl $(BUILDDIR)/$(ONT).obo $(BUILDDIR)/$(ONT).json $(BUILDDIR)/$(ONT)-base.owl $(BUILDDIR)/$(ONT)-term-branches.csv
 	cp $^ $(RELEASEDIR)
+
+# Every term in the release with its branch (disease, phenotype, measurement,
+# ...), one row per (term, branch), for EBI Search and other consumers. The
+# branches are the roots listed in term-branches.sparql. Obsolete terms are in
+# it too, with the branches of the live term that replaces them, so that data
+# still annotated with an obsolete ID can be given a branch.
+$(BUILDDIR)/$(ONT)-term-branches.csv: $(BUILDDIR)/$(ONT).owl $(SPARQLDIR)/term-branches.sparql $(SPARQLDIR)/obsolete-replacements.sparql ../scripts/term_branches.py
+	$(ROBOT) query -i $< \
+		--query $(SPARQLDIR)/term-branches.sparql $(BUILDDIR)/term-branches-live.csv \
+		--query $(SPARQLDIR)/obsolete-replacements.sparql $(BUILDDIR)/term-branches-obsolete.csv
+	python3 ../scripts/term_branches.py $(BUILDDIR)/term-branches-live.csv $(BUILDDIR)/term-branches-obsolete.csv -o $@
 	
 # The release is reasoned with ELK (OWL 2 EL) and is the same ontology HermiT
 # built before the switch. Two lists keep it so:
